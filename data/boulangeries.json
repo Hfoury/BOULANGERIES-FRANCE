@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T07:01:48.795009+00:00",
+  "generated_at": "2026-11-30T07:55:05.497962+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 29585,
+  "count": 29589,
   "items": [
     {
       "id": "node:7347567511",
@@ -5079,8 +5079,8 @@
       "adresse": "",
       "code_postal": "",
       "commune": "",
-      "latitude": 50.1561648,
-      "longitude": 2.342286,
+      "latitude": 50.1561714,
+      "longitude": 2.3422647,
       "telephone": "",
       "horaires": "",
       "site": "",
@@ -10419,7 +10419,7 @@
     {
       "id": "node:5153620490",
       "nom": "Au Pain d'Autrefois",
-      "adresse": "14, Traverse Antelmi",
+      "adresse": "",
       "code_postal": "",
       "commune": "",
       "latitude": 43.4326685,
@@ -25755,6 +25755,19 @@
       "horaires": "Mo-Fr 06:30-19:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/5350978423"
+    },
+    {
+      "id": "node:5717709944",
+      "nom": "Banette",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.7291783,
+      "longitude": 4.5685652,
+      "telephone": "+33 9 62 67 69 25",
+      "horaires": "Mo-Fr 04:30-19:00;Su 06:00-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/5717709944"
     },
     {
       "id": "node:5981139557",
@@ -63288,19 +63301,6 @@
       "osm_url": "https://www.openstreetmap.org/node/11305477367"
     },
     {
-      "id": "node:1830695035",
-      "nom": "Boulangerie Pâtisserie Rigal",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7357188,
-      "longitude": 4.6229372,
-      "telephone": "+33 4 75 64 36 88",
-      "horaires": "Tu-Sa 06:00-13:00,15:45-19:00;Su 06:00-12:30",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/1830695035"
-    },
-    {
       "id": "node:2736167597",
       "nom": "Boulangerie Pâtisserie Rivero",
       "adresse": "5, Rue de la République",
@@ -81018,19 +81018,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7765519788"
-    },
-    {
-      "id": "node:8043890991",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.888114,
-      "longitude": 3.591855,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/8043890991"
     },
     {
       "id": "node:8269523464",
@@ -101378,19 +101365,6 @@
       "osm_url": "https://www.openstreetmap.org/node/595558022"
     },
     {
-      "id": "node:598984768",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.6053906,
-      "longitude": 3.8825726,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/598984768"
-    },
-    {
       "id": "node:606149834",
       "nom": "Boulangerie sans nom",
       "adresse": "",
@@ -103573,19 +103547,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9653592356"
-    },
-    {
-      "id": "node:9702203316",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.4600004,
-      "longitude": 3.4228414,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/9702203316"
     },
     {
       "id": "node:9909381022",
@@ -121034,19 +120995,6 @@
       "osm_url": "https://www.openstreetmap.org/node/2087557075"
     },
     {
-      "id": "node:2091600106",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7522376,
-      "longitude": 4.6917509,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2091600106"
-    },
-    {
       "id": "node:2163610942",
       "nom": "Boulangerie sans nom",
       "adresse": "",
@@ -121370,19 +121318,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2461808523"
-    },
-    {
-      "id": "node:2476624939",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7291308,
-      "longitude": 4.5737372,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2476624939"
     },
     {
       "id": "node:2561055035",
@@ -122490,32 +122425,6 @@
       "osm_url": "https://www.openstreetmap.org/node/5681003590"
     },
     {
-      "id": "node:5717709944",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7291726,
-      "longitude": 4.5685035,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/5717709944"
-    },
-    {
-      "id": "node:5717816849",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7149092,
-      "longitude": 4.6311097,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/5717816849"
-    },
-    {
       "id": "node:5766637253",
       "nom": "Boulangerie sans nom",
       "adresse": "",
@@ -123047,19 +122956,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7342556543"
-    },
-    {
-      "id": "node:7346764599",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.6869156,
-      "longitude": 5.320539,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/7346764599"
     },
     {
       "id": "node:7591595311",
@@ -123684,19 +123580,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/10969229012"
-    },
-    {
-      "id": "node:10980283729",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.4442612,
-      "longitude": 4.3634786,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/10980283729"
     },
     {
       "id": "node:11049507370",
@@ -128821,6 +128704,19 @@
       "osm_url": "https://www.openstreetmap.org/way/1071998611"
     },
     {
+      "id": "node:10980283729",
+      "nom": "Brioche Sucrée",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.4442612,
+      "longitude": 4.3634786,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/10980283729"
+    },
+    {
       "id": "node:1821967149",
       "nom": "Brioche dorée",
       "adresse": "",
@@ -130316,6 +130212,19 @@
       "osm_url": "https://www.openstreetmap.org/node/2667279871"
     },
     {
+      "id": "node:2345405036",
+      "nom": "Carré Blanc",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.9066364,
+      "longitude": 1.8788824,
+      "telephone": "+33 950177278",
+      "horaires": "",
+      "site": "https://www.carreblanc.com/",
+      "osm_url": "https://www.openstreetmap.org/node/2345405036"
+    },
+    {
       "id": "node:7232024965",
       "nom": "Carré VIP",
       "adresse": "",
@@ -131092,7 +131001,7 @@
       "longitude": 2.3195691,
       "telephone": "",
       "horaires": "Mo,We-Sa 08:30-19:30; Su 09:00-14:00",
-      "site": "",
+      "site": "http://chambelland.com",
       "osm_url": "https://www.openstreetmap.org/node/5117934623"
     },
     {
@@ -141862,7 +141771,7 @@
     {
       "id": "node:9786789186",
       "nom": "Emile et Milly",
-      "adresse": "",
+      "adresse": "49, Avenue Marcel Lacassagne",
       "code_postal": "",
       "commune": "",
       "latitude": 44.1768428,
@@ -154153,7 +154062,7 @@
       "latitude": 43.6577329,
       "longitude": 6.9211832,
       "telephone": "",
-      "horaires": "Mo-Su 06:30-19:00",
+      "horaires": "Mo-Sa 06:30-19:00",
       "site": "https://jeanluc-pele.com/",
       "osm_url": "https://www.openstreetmap.org/node/11425531242"
     },
@@ -154663,19 +154572,6 @@
       "horaires": "Mo-Fr 07:00-19:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3432111648"
-    },
-    {
-      "id": "node:2782897032",
-      "nom": "Joséphine Bakery",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.8557735,
-      "longitude": 2.3333935,
-      "telephone": "",
-      "horaires": "Mo-Fr 07:30-19:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2782897032"
     },
     {
       "id": "node:2771945177",
@@ -155664,6 +155560,19 @@
       "horaires": "Tu-Sa 07:30-19:00; Su 08:00-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/630657071"
+    },
+    {
+      "id": "node:14430478518",
+      "nom": "Kookiz Coffee",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.6441069,
+      "longitude": 1.8248576,
+      "telephone": "+33 6 38 69 36 20",
+      "horaires": "Mo-We 12:00-18:30; Th off; Fr 12:00-18:30; Sa 10:00-18:30",
+      "site": "https://www.kookizcoffee.fr/",
+      "osm_url": "https://www.openstreetmap.org/node/14430478518"
     },
     {
       "id": "node:11061340496",
@@ -166547,6 +166456,19 @@
       "osm_url": "https://www.openstreetmap.org/node/9147997201"
     },
     {
+      "id": "node:1830695035",
+      "nom": "La Boulangerie",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.7357188,
+      "longitude": 4.6229372,
+      "telephone": "+33 4 75 64 36 88",
+      "horaires": "Tu-Fr 06:30-13:00,17:00-19:00;Sa 06:30-13:00; Su 07:00-12:30",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/1830695035"
+    },
+    {
       "id": "node:7339675623",
       "nom": "La Boulangerie",
       "adresse": "",
@@ -167637,6 +167559,19 @@
       "horaires": "Mo-Sa 06:30-20:00; Su 06:30-12:30",
       "site": "https://www.laboulangeriedumarche.fr/nos-boulangeries/soyons/",
       "osm_url": "https://www.openstreetmap.org/node/14208340862"
+    },
+    {
+      "id": "node:14427455963",
+      "nom": "La Boulangerie du Marché",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.8509374,
+      "longitude": 4.8691535,
+      "telephone": "+33 4 26 42 60 89",
+      "horaires": "Mo-Sa 06:30-19:30;Su 06:30-12:30",
+      "site": "https://www.laboulangeriedumarche.fr/nos-boulangeries/etoile-sur-rhone/",
+      "osm_url": "https://www.openstreetmap.org/node/14427455963"
     },
     {
       "id": "node:8429168974",
@@ -179937,6 +179872,19 @@
       "osm_url": "https://www.openstreetmap.org/node/13440461436"
     },
     {
+      "id": "node:14424839914",
+      "nom": "La Mie Câline",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 46.3051691,
+      "longitude": -0.4892014,
+      "telephone": "+33 5 49 16 52 57",
+      "horaires": "Mo-Su 06:30-19:30",
+      "site": "https://www.lamiecaline.com/boutiques/niort-bessines/",
+      "osm_url": "https://www.openstreetmap.org/node/14424839914"
+    },
+    {
       "id": "way:39180676",
       "nom": "La Mie Câline",
       "adresse": "4, Rue du Marché Notre Dame",
@@ -184078,7 +184026,7 @@
       "commune": "",
       "latitude": 43.2969685,
       "longitude": 5.3715154,
-      "telephone": "04 91 93 27 82",
+      "telephone": "+33 4 91 93 27 82",
       "horaires": "Mo-Su 06:00-21:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1250893403"
@@ -189193,19 +189141,6 @@
       "osm_url": "https://www.openstreetmap.org/node/1635124578"
     },
     {
-      "id": "node:2951329122",
-      "nom": "La Tradition de Châtillon",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.8032177,
-      "longitude": 2.2877789,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2951329122"
-    },
-    {
       "id": "node:2590044917",
       "nom": "La Tradition de Courbevoie",
       "adresse": "",
@@ -189269,6 +189204,19 @@
       "horaires": "Mo-Sa 07:00-20:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/877958868"
+    },
+    {
+      "id": "node:5717816849",
+      "nom": "La Traditionnelle",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.7149092,
+      "longitude": 4.6311097,
+      "telephone": "+33 7 70 25 11 44",
+      "horaires": "We 05:45-13:00,15:30-18:00;Th-Fr 05:45-13:00,15:30-17:30;Sa 05:45-13:00;Su 05:45-12:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/5717816849"
     },
     {
       "id": "node:5105596041",
@@ -190166,19 +190114,6 @@
       "horaires": "Mo-Sa 07:00-20:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1351124377"
-    },
-    {
-      "id": "node:10215270309",
-      "nom": "La boulangerie Imaginaire",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.4597844,
-      "longitude": 3.4226349,
-      "telephone": "+33 4 67 98 22 53",
-      "horaires": "Tu-Sa 07:00-19:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/10215270309"
     },
     {
       "id": "node:9124855877",
@@ -193143,6 +193078,19 @@
       "horaires": "Tu-Fr 06:30-14:00; Sa 07:00-14:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/12236054426"
+    },
+    {
+      "id": "node:14427395163",
+      "nom": "La ptite boulange",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.2991036,
+      "longitude": 4.5670612,
+      "telephone": "",
+      "horaires": "",
+      "site": "laptiteboulangedalex.fr",
+      "osm_url": "https://www.openstreetmap.org/node/14427395163"
     },
     {
       "id": "node:2802075828",
@@ -205508,6 +205456,19 @@
       "osm_url": "https://www.openstreetmap.org/node/2140498762"
     },
     {
+      "id": "node:14427236845",
+      "nom": "Le Fournil de la Dysse",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.6953949,
+      "longitude": 3.5054452,
+      "telephone": "",
+      "horaires": "Tu-Sa 08:00-13:30,16:00-19:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14427236845"
+    },
+    {
       "id": "node:5022605152",
       "nom": "Le Fournil de la Forge",
       "adresse": "",
@@ -214101,6 +214062,19 @@
       "osm_url": "https://www.openstreetmap.org/node/10873512505"
     },
     {
+      "id": "node:14425145399",
+      "nom": "Le Pavillon des Pains",
+      "adresse": "6, Place de Cordouan",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.776647,
+      "longitude": 2.2454981,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14425145399"
+    },
+    {
       "id": "node:9708948518",
       "nom": "Le Pavot",
       "adresse": "",
@@ -215945,6 +215919,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13125784417"
+    },
+    {
+      "id": "node:9702203316",
+      "nom": "Le Pézenas",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.4600004,
+      "longitude": 3.4228414,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/9702203316"
     },
     {
       "id": "node:13101151753",
@@ -221171,6 +221158,19 @@
       "horaires": "Mo-Fr 07:00 - 13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/10111411549"
+    },
+    {
+      "id": "node:598984768",
+      "nom": "Le petit casino",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.6053906,
+      "longitude": 3.8825726,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/598984768"
     },
     {
       "id": "node:9918947509",
@@ -227346,6 +227346,19 @@
       "horaires": "Mo-Sa 06:00-20:00; Su 06:00-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/4587924439"
+    },
+    {
+      "id": "node:10215270309",
+      "nom": "Les Pains du Cours",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.4597844,
+      "longitude": 3.4226349,
+      "telephone": "+33 4 67 98 22 53",
+      "horaires": "Tu-Sa 07:00-19:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/10215270309"
     },
     {
       "id": "node:11016769687",
@@ -237982,6 +237995,19 @@
       "osm_url": "https://www.openstreetmap.org/node/11016878707"
     },
     {
+      "id": "node:7346764599",
+      "nom": "Maison D' S R",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.6868992,
+      "longitude": 5.3206721,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/7346764599"
+    },
+    {
       "id": "node:11277029876",
       "nom": "Maison Da Costa",
       "adresse": "",
@@ -245587,6 +245613,19 @@
       "osm_url": "https://www.openstreetmap.org/node/2644786783"
     },
     {
+      "id": "node:14427130010",
+      "nom": "Maison Seghaier",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.7900338,
+      "longitude": 2.2631903,
+      "telephone": "",
+      "horaires": "Mo-Su 06:00-20:30",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14427130010"
+    },
+    {
       "id": "way:851612411",
       "nom": "Maison Segonds",
       "adresse": "",
@@ -246196,6 +246235,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9207601910"
+    },
+    {
+      "id": "node:5018517096",
+      "nom": "Maison Vaccara",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.4008203,
+      "longitude": 1.2197614,
+      "telephone": "",
+      "horaires": "07:00-13:00,16:00-19:00; We off",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/5018517096"
     },
     {
       "id": "node:1944730015",
@@ -255625,13 +255677,13 @@
     {
       "id": "node:13381501197",
       "nom": "Maury",
-      "adresse": "",
+      "adresse": "72, Avenue Marcel Lacassagne",
       "code_postal": "",
       "commune": "",
       "latitude": 44.1764344,
       "longitude": 1.6169381,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Sa 06:00-19:00; Su 06:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13381501197"
     },
@@ -260997,8 +261049,8 @@
       "adresse": "",
       "code_postal": "",
       "commune": "",
-      "latitude": 44.2765059,
-      "longitude": 5.2735252,
+      "latitude": 44.2765027,
+      "longitude": 5.2735292,
       "telephone": "",
       "horaires": "Mo,Su off; Tu-Fr 05:00-12:30,16:00-19:00; Sa 05:00-13:00",
       "site": "",
@@ -262771,6 +262823,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3804326622"
+    },
+    {
+      "id": "node:14430576372",
+      "nom": "Pain des Champs",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 50.6743731,
+      "longitude": 2.0291563,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14430576372"
     },
     {
       "id": "node:6985376430",
@@ -275396,19 +275461,6 @@
       "osm_url": "https://www.openstreetmap.org/node/2984735962"
     },
     {
-      "id": "node:5018517096",
-      "nom": "Ronde des pains",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.4008203,
-      "longitude": 1.2197614,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/5018517096"
-    },
-    {
       "id": "node:1112937940",
       "nom": "Rosa",
       "adresse": "7, Place des Échoppes",
@@ -280448,7 +280500,7 @@
       "latitude": 48.4013186,
       "longitude": -4.4550953,
       "telephone": "+33 2 98 41 75 77",
-      "horaires": "Tu-Sa 07:00-19:30; Su 07:00-13:00",
+      "horaires": "Tu-Sa 07:00-19:00; Su 07:00-13:00",
       "site": "https://www.tartinesdautrefois.fr/",
       "osm_url": "https://www.openstreetmap.org/node/738042168"
     },
@@ -287850,19 +287902,6 @@
       "osm_url": "https://www.openstreetmap.org/node/12287700892"
     },
     {
-      "id": "node:3653913767",
-      "nom": "Ô temps des tartines",
-      "adresse": "37, Rue Jean-Baptiste Robert",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 47.2088418,
-      "longitude": -1.5044151,
-      "telephone": "",
-      "horaires": "Mo,Tu,Th,Fr 07:00-13:30,15:30-19:00; Sa 07:00-13:00; Su 07:30-13:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/3653913767"
-    },
-    {
       "id": "node:838555008",
       "nom": "Ô'délices d'Alex",
       "adresse": "",
@@ -290789,7 +290828,7 @@
     },
     {
       "id": "node:1909144778",
-      "nom": "Boulangerie sans nom",
+      "nom": "Grimouille",
       "adresse": "Telgruc-sur-Mer",
       "code_postal": "",
       "commune": "Telgruc-sur-Mer",
@@ -293188,7 +293227,7 @@
       "latitude": 43.9405631375,
       "longitude": 5.7688743625,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Fr 06:30-18:30; Sa 06:30-12:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/153380125"
     },
@@ -315710,7 +315749,7 @@
     },
     {
       "id": "way:274270702",
-      "nom": "Le Pétrin d'Augustin",
+      "nom": "Boulangerie Lallemand",
       "adresse": "41, Avenue de Verdun, 34120, Pézenas",
       "code_postal": "34120",
       "commune": "Pézenas",
@@ -328956,19 +328995,6 @@
       "osm_url": "https://www.openstreetmap.org/node/12381985151"
     },
     {
-      "id": "node:2345405036",
-      "nom": "Carré Blanc",
-      "adresse": "126, Rue du Petit Chasseur, 45140, Saint-Jean-de-la-Ruelle",
-      "code_postal": "45140",
-      "commune": "Saint-Jean-de-la-Ruelle",
-      "latitude": 47.9066364,
-      "longitude": 1.8788824,
-      "telephone": "+33 950177278",
-      "horaires": "",
-      "site": "https://www.carreblanc.com/",
-      "osm_url": "https://www.openstreetmap.org/node/2345405036"
-    },
-    {
       "id": "node:7363633667",
       "nom": "Carré Blanc",
       "adresse": "43, Rue des Dix Arpents, 45140, Saint-Jean-de-la-Ruelle",
@@ -336691,6 +336717,19 @@
       "osm_url": "https://www.openstreetmap.org/node/8181496748"
     },
     {
+      "id": "node:14429390401",
+      "nom": "Ferme de Kerbirio",
+      "adresse": "2 bis, Kerbirio, 56950",
+      "code_postal": "56950",
+      "commune": "",
+      "latitude": 47.6311953,
+      "longitude": -2.977748,
+      "telephone": "",
+      "horaires": "We-Th 16:30-19:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14429390401"
+    },
+    {
       "id": "node:7772506066",
       "nom": "Au pain qui Crac'h, Maître Artisan",
       "adresse": "5, Impasse Lann Kermarquer, 56950, Crac'h",
@@ -341629,6 +341668,19 @@
       "horaires": "06:30-19:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/6278659686"
+    },
+    {
+      "id": "node:8043890991",
+      "nom": "Carvalho Manuel",
+      "adresse": "9, Place du Commerce, 63550",
+      "code_postal": "63550",
+      "commune": "",
+      "latitude": 45.888114,
+      "longitude": 3.591855,
+      "telephone": "",
+      "horaires": "Sa 06:30-12:45, 15:30-18:30; Su 06:30-13:00; Tu-Fr 06:30-12:45, 15:00-19:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/8043890991"
     },
     {
       "id": "node:2429839792",
@@ -351317,14 +351369,14 @@
     },
     {
       "id": "node:3978661412",
-      "nom": "Les Délices du Fournil",
+      "nom": "Les Gourmandises Lyonnaises",
       "adresse": "67, Rue de Lyon, 69590, Saint-Symphorien-sur-Coise",
       "code_postal": "69590",
       "commune": "Saint-Symphorien-sur-Coise",
       "latitude": 45.6320869,
       "longitude": 4.4560893,
       "telephone": "+33478484289",
-      "horaires": "Mo-Sa 06:00-19:30; Th off; Su 06:30-12:30",
+      "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3978661412"
     },
@@ -361404,6 +361456,19 @@
       "osm_url": "https://www.openstreetmap.org/node/1333013557"
     },
     {
+      "id": "node:1333013548",
+      "nom": "L'Oxalys",
+      "adresse": "51, Route de Paris, 76240, Bonsecours",
+      "code_postal": "76240",
+      "commune": "Bonsecours",
+      "latitude": 49.4215254,
+      "longitude": 1.1266688,
+      "telephone": "+33 2 35 80 50 23",
+      "horaires": "Tu-Fr 06:30-19:30; Sa 07:00-19:00; Su 07:00-13:00; Mo off",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/1333013548"
+    },
+    {
       "id": "node:9494888009",
       "nom": "Maison Buray",
       "adresse": "1 F, Route de Paris, 76240, Bonsecours",
@@ -361415,19 +361480,6 @@
       "horaires": "Mo-Fr 07:00-20:00; Sa 07:00-18:30; Su off",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9494888009"
-    },
-    {
-      "id": "node:1333013548",
-      "nom": "Thuault",
-      "adresse": "51, Route de Paris, 76240, Bonsecours",
-      "code_postal": "76240",
-      "commune": "Bonsecours",
-      "latitude": 49.4215254,
-      "longitude": 1.1266688,
-      "telephone": "+33 2 35 80 50 23",
-      "horaires": "Tu-Fr 06:30-19:30; Sa 07:00-19:00; Su 07:00-13:00; Mo off",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/1333013548"
     },
     {
       "id": "node:1332567855",
@@ -364025,7 +364077,7 @@
       "latitude": 48.7705705,
       "longitude": 2.6894915,
       "telephone": "",
-      "horaires": "Su-Fr 06:00-20:00",
+      "horaires": "Su-Fr 06:00-21:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2291758580"
     },
@@ -367886,7 +367938,7 @@
       "latitude": 49.8909453,
       "longitude": 2.3054551,
       "telephone": "+33 3 22 91 47 83",
-      "horaires": "Mo-Sa 07:00-20:00; 2026 Nov 11 10:00-18:00; 2026 Dec 25 off; 2027 Jan 01 off",
+      "horaires": "Mo-Sa 07:00-20:00; Su 08:00-19:00; 2026 Dec 25 off; 2027 Jan 01 off",
       "site": "https://boutiques.mamatte.fr/amiens-gare/",
       "osm_url": "https://www.openstreetmap.org/node/4857851880"
     },
@@ -376840,8 +376892,8 @@
       "adresse": "Allée Albert Thomas, 91300, Massy",
       "code_postal": "91300",
       "commune": "Massy",
-      "latitude": 48.7354556,
-      "longitude": 2.2625335,
+      "latitude": 48.735381,
+      "longitude": 2.262554,
       "telephone": "+33 1 69 30 07 83",
       "horaires": "Tu-Su 07:30-13:30,15:30-19:30",
       "site": "",
@@ -380899,7 +380951,7 @@
       "latitude": 48.8948193,
       "longitude": 2.4255621,
       "telephone": "+33 1 80 60 15 16",
-      "horaires": "",
+      "horaires": "Mo-Fr 06:00-21:30; Sa,Su 07:00-21:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7231449583"
     },
