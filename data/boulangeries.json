@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:23:41.293894+00:00",
+  "generated_at": "2026-12-11T22:33:34.810545+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 29613,
+  "count": 29617,
   "items": [
     {
       "id": "node:7347567511",
@@ -4021,6 +4021,19 @@
       "osm_url": "https://www.openstreetmap.org/node/9922112581"
     },
     {
+      "id": "node:14476986780",
+      "nom": "Artisan Boulanger Pâtissier \"Le Fournil du Val\"",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.437197,
+      "longitude": 6.0704957,
+      "telephone": "+33 4 94 78 25 05",
+      "horaires": "Mo-Su 6:00-19:50",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14476986780"
+    },
+    {
       "id": "node:1692189215",
       "nom": "Artisan Boulanger Pâtissier Beaufils G.",
       "adresse": "",
@@ -4435,6 +4448,45 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13725819400"
+    },
+    {
+      "id": "node:14476775842",
+      "nom": "Artisan boulanger pâtissier",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.8588766,
+      "longitude": 2.4100122,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14476775842"
+    },
+    {
+      "id": "node:14476846348",
+      "nom": "Artisan boulanger pâtissier",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.8635404,
+      "longitude": 2.4091322,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14476846348"
+    },
+    {
+      "id": "node:14476848238",
+      "nom": "Artisan boulanger pâtissier",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.8481593,
+      "longitude": 2.4115749,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14476848238"
     },
     {
       "id": "node:2493769338",
@@ -15456,7 +15508,7 @@
       "latitude": 42.5817844,
       "longitude": 2.8719091,
       "telephone": "+33 7 78 82 50 21",
-      "horaires": "Tu-Sa 06:30-13:30,16:00-19:30; Su 06:30-13:30",
+      "horaires": "Mo-Su 06:30-20:00",
       "site": "https://www.aupaingourmet.fr/",
       "osm_url": "https://www.openstreetmap.org/node/7419798521"
     },
@@ -17055,7 +17107,7 @@
       "latitude": 43.8959653,
       "longitude": -0.4910606571428571,
       "telephone": "+33 5 58 44 59 74",
-      "horaires": "Mo-Sa 07:00-19:30",
+      "horaires": "Mo-Sa 06:30-19:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/231695099"
     },
@@ -29020,19 +29072,6 @@
       "osm_url": "https://www.openstreetmap.org/node/13673719058"
     },
     {
-      "id": "node:11499649974",
-      "nom": "Boulanger Banette Pâtissier",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.7643282,
-      "longitude": 0.630187,
-      "telephone": "+33 2 33 24 12 03",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/11499649974"
-    },
-    {
       "id": "node:1110778367",
       "nom": "Boulanger Couillard",
       "adresse": "",
@@ -29525,19 +29564,6 @@
       "horaires": "Mo 06:00-20:00; We-Su 06:00-20:00",
       "site": "https://www.lamie-du-pain.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1400316276"
-    },
-    {
-      "id": "node:6461378119",
-      "nom": "Boulanger Pâtissier Moyon",
-      "adresse": "10, Rue Alexandre Jenvret",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 47.5653685,
-      "longitude": -1.6259886,
-      "telephone": "+33 2 40 79 43 19",
-      "horaires": "Mo-Sa 06:30-19:30",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/6461378119"
     },
     {
       "id": "way:163486075",
@@ -33490,19 +33516,6 @@
       "horaires": "Fr-Tu 07:00-20:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/6983479489"
-    },
-    {
-      "id": "node:12920132497",
-      "nom": "Boulangerie Ange",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.6280844,
-      "longitude": 4.9595517,
-      "telephone": "+33 3 25 09 34 32",
-      "horaires": "Mo-Sa 06:30-19:30",
-      "site": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-dizier/",
-      "osm_url": "https://www.openstreetmap.org/node/12920132497"
     },
     {
       "id": "node:4429450101",
@@ -39080,6 +39093,19 @@
       "horaires": "Tu-Sa 06:30-12:30, 16:00-19:00; Su 06:30-12:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/919948593"
+    },
+    {
+      "id": "node:6461378117",
+      "nom": "Boulangerie Chabot",
+      "adresse": "24, Rue Alexis Letourneau",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.5644427,
+      "longitude": -1.6264741,
+      "telephone": "+33 2 40 79 48 23",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/6461378117"
     },
     {
       "id": "node:4148919690",
@@ -45010,6 +45036,19 @@
       "osm_url": "https://www.openstreetmap.org/node/3139195487"
     },
     {
+      "id": "node:1788263966",
+      "nom": "Boulangerie Guehery",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.2257241,
+      "longitude": 0.1291157,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/1788263966"
+    },
+    {
       "id": "node:12923009890",
       "nom": "Boulangerie Guemard",
       "adresse": "",
@@ -46071,7 +46110,7 @@
       "latitude": 47.2012176,
       "longitude": -1.546648,
       "telephone": "+33 2 40 75 44 30",
-      "horaires": "Mo-Fr 07:30-19:00; Sa 07:30-14:00",
+      "horaires": "Mo-Fr 07:00-19:00; Sa 08:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3610945497"
     },
@@ -141665,19 +141704,6 @@
       "osm_url": "https://www.openstreetmap.org/node/9247230972"
     },
     {
-      "id": "node:9786789186",
-      "nom": "Emile et Milly",
-      "adresse": "49, Avenue Marcel Lacassagne",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.1768428,
-      "longitude": 1.6194771,
-      "telephone": "+33 5 63 31 23 98",
-      "horaires": "Mo-Su 06:30-20:00",
-      "site": "https://www.lapanetiere.fr/",
-      "osm_url": "https://www.openstreetmap.org/node/9786789186"
-    },
-    {
       "id": "node:2178516865",
       "nom": "Emile&Milly",
       "adresse": "",
@@ -141686,7 +141712,7 @@
       "latitude": 44.0260574,
       "longitude": 1.3664724,
       "telephone": "+33 5 63 93 34 61",
-      "horaires": "Mo-Su 06:00-20:00",
+      "horaires": "Mo-Su 06:00-20:00; 2026 Dec 24-25 06:30-19:00; 2026 Dec 31 06:30-19:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2178516865"
     },
@@ -148488,19 +148514,6 @@
       "horaires": "Mo,Tu,Th-Sa 07:00-19:00; Su 07:00-18:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/842667681"
-    },
-    {
-      "id": "node:6461378117",
-      "nom": "François Frangeul",
-      "adresse": "24, Rue Alexis Letourneau",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 47.5644427,
-      "longitude": -1.6264741,
-      "telephone": "+33 2 40 79 48 23",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/6461378117"
     },
     {
       "id": "node:1236523494",
@@ -160242,6 +160255,19 @@
       "osm_url": "https://www.openstreetmap.org/node/4336094098"
     },
     {
+      "id": "node:14475451155",
+      "nom": "L'Umami",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.5402622,
+      "longitude": 2.0270086,
+      "telephone": "+33 5 65 63 53 28",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14475451155"
+    },
+    {
       "id": "node:11902129489",
       "nom": "L'Univers Gourmand",
       "adresse": "",
@@ -161241,6 +161267,19 @@
       "horaires": "Mo-Tu 06:30-13:00, 16:00-19:00; We 06:30-13:00; Th-Sa 06:30-13:00, 16:00-19:00; Su 06:30-13:00",
       "site": "https://www.franceboulangerie.fr/boulangeries/atelier-panisse-le-lavandou/",
       "osm_url": "https://www.openstreetmap.org/node/10053938617"
+    },
+    {
+      "id": "node:9922260653",
+      "nom": "L'atelier Papilles",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.9181377,
+      "longitude": 1.9812127,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/9922260653"
     },
     {
       "id": "node:11554352219",
@@ -182935,7 +182974,7 @@
       "latitude": 43.3194657,
       "longitude": -0.3490012,
       "telephone": "+33 5 59 84 77 92",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/6882485339"
     },
@@ -182948,7 +182987,7 @@
       "latitude": 44.7840301,
       "longitude": -0.5659756,
       "telephone": "+33 5 64 72 11 92",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/7282781560"
     },
@@ -182974,7 +183013,7 @@
       "latitude": 43.7128165,
       "longitude": -1.2313611,
       "telephone": "+33 5 54 38 00 58",
-      "horaires": "Mo-Su 06:00-20:00",
+      "horaires": "Mo-Su 06:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/12401136968"
     },
@@ -183000,7 +183039,7 @@
       "latitude": 44.8697986,
       "longitude": -0.50068152,
       "telephone": "+33 5 56 38 76 27",
-      "horaires": "Mo-Su 06:30-19:00",
+      "horaires": "Mo-Su 06:30-19:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/228104022"
     },
@@ -183156,7 +183195,7 @@
       "latitude": 43.2107804,
       "longitude": 2.3405212,
       "telephone": "+33 4 68 11 38 85",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1641805588"
     },
@@ -183182,7 +183221,7 @@
       "latitude": 43.6605627,
       "longitude": 3.9357156,
       "telephone": "+33 4 67 79 48 53",
-      "horaires": "Mo-Sa 06:30-20:00; Su 06:30-14:00",
+      "horaires": "Mo-Sa 06:30-20:00; Su 06:30-14:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/4197045070"
     },
@@ -183208,7 +183247,7 @@
       "latitude": 43.229759,
       "longitude": 3.0523262,
       "telephone": "+33 4 68 46 20 24",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/11368064262"
     },
@@ -183234,7 +183273,7 @@
       "latitude": 43.1070507,
       "longitude": 3.0861489,
       "telephone": "+33 6 82 75 17 46",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13569978701"
     },
@@ -183260,7 +183299,7 @@
       "latitude": 43.61030898,
       "longitude": 3.4628656399999995,
       "telephone": "",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/1125797655"
     },
@@ -183286,7 +183325,7 @@
       "latitude": 45.1643971,
       "longitude": 1.4971578,
       "telephone": "+33 5 64 72 28 63",
-      "horaires": "Mo-Su 06:30-19:30",
+      "horaires": "Mo-Su 06:30-19:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/11013656584"
     },
@@ -183299,7 +183338,7 @@
       "latitude": 45.174329,
       "longitude": 1.5773706,
       "telephone": "+33 5 44 31 63 09",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/11013803786"
     },
@@ -183338,7 +183377,7 @@
       "latitude": 43.6002812,
       "longitude": 1.3235608,
       "telephone": "+33 5 61 30 46 81",
-      "horaires": "Mo-Su 07:00-20:00; Mo-Su,PH 07:00-13:30,15:30-18:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00; Mo-Su,PH 07:00-13:30,15:30-18:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/669091667"
     },
@@ -183364,7 +183403,7 @@
       "latitude": 43.5855314,
       "longitude": 1.5246405,
       "telephone": "+33 5 61 24 54 20",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1261028329"
     },
@@ -183390,7 +183429,7 @@
       "latitude": 43.6181212,
       "longitude": 1.4368675,
       "telephone": "+33 5 62 72 04 49",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1919370363"
     },
@@ -183403,7 +183442,7 @@
       "latitude": 43.5728367,
       "longitude": 1.3403276,
       "telephone": "+33 5 34 59 88 23",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2005341130"
     },
@@ -183416,7 +183455,7 @@
       "latitude": 43.5918612,
       "longitude": 1.4443526,
       "telephone": "+33 5 61 25 22 80",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2288384494"
     },
@@ -183429,7 +183468,7 @@
       "latitude": 43.6086511,
       "longitude": 1.4452658,
       "telephone": "+33 5 61 12 17 55",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2445153771"
     },
@@ -183442,7 +183481,7 @@
       "latitude": 43.59971,
       "longitude": 1.4414161,
       "telephone": "+33 5 61 73 29 90",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2459885320"
     },
@@ -183455,7 +183494,7 @@
       "latitude": 43.6037387,
       "longitude": 1.4503993,
       "telephone": "+33 5 64 72 20 63",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2463356596"
     },
@@ -183481,7 +183520,7 @@
       "latitude": 43.6989362,
       "longitude": 1.8145666,
       "telephone": "+33 5 63 34 63 14",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/2721293581"
     },
@@ -183494,7 +183533,7 @@
       "latitude": 44.5551895,
       "longitude": 2.2571493,
       "telephone": "+33 5 65 43 34 59",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/3896173571"
     },
@@ -183507,7 +183546,7 @@
       "latitude": 43.503611,
       "longitude": 1.5114261,
       "telephone": "+33 5 61 24 58 94",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/3956707487"
     },
@@ -183520,7 +183559,7 @@
       "latitude": 43.8994338,
       "longitude": 1.8870079,
       "telephone": "+33 5 63 33 59 18",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/6049510130"
     },
@@ -183533,7 +183572,7 @@
       "latitude": 43.90166,
       "longitude": 1.9026625,
       "telephone": "+33 5 63 58 71 32",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/9028627535"
     },
@@ -183546,7 +183585,7 @@
       "latitude": 44.0422299,
       "longitude": 1.1047853,
       "telephone": "+33 5 63 95 13 55",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/9264366568"
     },
@@ -183559,7 +183598,7 @@
       "latitude": 43.6395662,
       "longitude": 1.4297336,
       "telephone": "",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9310885709"
     },
@@ -183590,19 +183629,6 @@
       "osm_url": "https://www.openstreetmap.org/node/10733330103"
     },
     {
-      "id": "node:10741397914",
-      "nom": "La Panetière",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.1112357,
-      "longitude": 0.7411636,
-      "telephone": "+33 5 61 95 46 31",
-      "horaires": "Mo-Su 07:00-20:00",
-      "site": "https://www.lapanetiere.fr/",
-      "osm_url": "https://www.openstreetmap.org/node/10741397914"
-    },
-    {
       "id": "node:10994093498",
       "nom": "La Panetière",
       "adresse": "",
@@ -183611,7 +183637,7 @@
       "latitude": 43.9196688,
       "longitude": 2.1326533,
       "telephone": "+33 5 63 38 09 81",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/10994093498"
     },
@@ -183637,7 +183663,7 @@
       "latitude": 43.1211604,
       "longitude": 0.3831536,
       "telephone": "+33 5 62 40 93 40",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/12039904469"
     },
@@ -183650,7 +183676,7 @@
       "latitude": 44.607945,
       "longitude": 2.0310282,
       "telephone": "+33 5 65 50 16 52",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/12823644296"
     },
@@ -183676,7 +183702,7 @@
       "latitude": 43.6359398,
       "longitude": 1.4724946,
       "telephone": "+33 5 64 72 14 85",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13691343501"
     },
@@ -183689,7 +183715,7 @@
       "latitude": 44.0426773,
       "longitude": 2.1576396,
       "telephone": "+33 5 64 72 24 96",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13919601901"
     },
@@ -183702,7 +183728,7 @@
       "latitude": 43.58246487,
       "longitude": 1.47296465,
       "telephone": "+33 5 62 57 86 54",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/way/74869146"
     },
@@ -183715,7 +183741,7 @@
       "latitude": 43.40467384,
       "longitude": 1.7107643,
       "telephone": "+33 5 61 83 32 88",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/way/79100262"
     },
@@ -183728,7 +183754,7 @@
       "latitude": 44.4666049375,
       "longitude": 1.427981175,
       "telephone": "+33 5 65 22 67 82",
-      "horaires": "Mo 07:00-20:00; We-Su 07:00-20:00",
+      "horaires": "Mo 07:00-20:00; We-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/way/82467739"
     },
@@ -183897,7 +183923,7 @@
       "latitude": 43.3076663,
       "longitude": -0.3761144,
       "telephone": "+33 5 64 72 52 65",
-      "horaires": "Mo-Su 06:00-20:00",
+      "horaires": "Mo-Su 06:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/14070188301"
     },
@@ -183910,7 +183936,7 @@
       "latitude": 43.9671913,
       "longitude": 1.3395913,
       "telephone": "+33 5 64 72 03 58",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2160940433"
     },
@@ -183923,7 +183949,7 @@
       "latitude": 43.7045399,
       "longitude": 1.4672445,
       "telephone": "",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/14289401501"
     },
@@ -183936,7 +183962,7 @@
       "latitude": 44.8606898,
       "longitude": -0.6119401,
       "telephone": "+33 5 56 08 86 39",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13573371101"
     },
@@ -183949,7 +183975,7 @@
       "latitude": 43.3501465,
       "longitude": 1.470638,
       "telephone": "+33 5 61 50 69 88",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1894930086"
     },
@@ -183962,7 +183988,7 @@
       "latitude": 43.8405531,
       "longitude": 1.2395239,
       "telephone": "+33 5 63 31 75 81",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/6253696447"
     },
@@ -183975,7 +184001,7 @@
       "latitude": 44.3487395,
       "longitude": 2.036782,
       "telephone": "+33 5 65 81 25 00",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13570042701"
     },
@@ -183988,7 +184014,7 @@
       "latitude": 43.6528283,
       "longitude": 1.3286293,
       "telephone": "+33 5 62 13 72 06",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13570183101"
     },
@@ -184001,7 +184027,7 @@
       "latitude": 43.8589678,
       "longitude": 1.5018995,
       "telephone": "+33 5 61 70 07 61",
-      "horaires": "Mo-We 07:00-20:00; Fr-Su 07:00-20:00",
+      "horaires": "Mo-We 07:00-20:00; Fr-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13573162901"
     },
@@ -184014,7 +184040,7 @@
       "latitude": 43.6590172,
       "longitude": 1.470377,
       "telephone": "+33 5 61 29 81 87",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13573253501"
     },
@@ -184027,7 +184053,7 @@
       "latitude": 42.9890257,
       "longitude": 1.1396246,
       "telephone": "+33 5 61 96 58 22",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-18:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1640297239"
     },
@@ -184040,7 +184066,7 @@
       "latitude": 44.038013,
       "longitude": 1.3583777,
       "telephone": "+33 5 63 66 51 14",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13576197301"
     },
@@ -184053,7 +184079,7 @@
       "latitude": 44.0086647,
       "longitude": 1.3758126,
       "telephone": "+33 5 63 63 81 35",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13576197601"
     },
@@ -184131,7 +184157,7 @@
       "latitude": 43.0302703,
       "longitude": 2.9733133,
       "telephone": "+33 4 68 42 34 08",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/9909828342"
     },
@@ -184508,7 +184534,7 @@
       "latitude": 44.36498,
       "longitude": 2.0420295,
       "telephone": "+33 5 65 45 02 82",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/3362115020"
     },
@@ -198737,7 +198763,7 @@
     {
       "id": "node:4284649768",
       "nom": "Le Fournil D'Alex",
-      "adresse": "",
+      "adresse": "4, Place Saint-Léonard",
       "code_postal": "",
       "commune": "",
       "latitude": 48.3518054,
@@ -202916,7 +202942,7 @@
       "latitude": 43.6132423,
       "longitude": 1.4120119,
       "telephone": "+33 5 34 41 19 23",
-      "horaires": "Mo-Su 07:30-20:30",
+      "horaires": "Mo-Su 07:30-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1674562973"
     },
@@ -202929,7 +202955,7 @@
       "latitude": 43.553895325,
       "longitude": 1.4684415875,
       "telephone": "+33 5 62 24 43 41",
-      "horaires": "Mo-Su 07:30-20:30; Mo-Su,PH 07:00-20:00",
+      "horaires": "Mo-Su 07:30-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00; Mo-Su,PH 07:00-20:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/52656971"
     },
@@ -210027,7 +210053,7 @@
       "latitude": 43.19341093333333,
       "longitude": 3.0094474666666664,
       "telephone": "+33 4 58 28 14 10",
-      "horaires": "Mo-Su 06:00-20:00",
+      "horaires": "Mo-Su 06:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.boulangeriedumoulin.com/nos-boulangeries/boulangerie-du-moulin",
       "osm_url": "https://www.openstreetmap.org/way/92089661"
     },
@@ -211512,6 +211538,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/4994904786"
+    },
+    {
+      "id": "node:11499649974",
+      "nom": "Le P'tit qu'a l'Pain",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.7643282,
+      "longitude": 0.630187,
+      "telephone": "+33 2 33 24 12 03",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/11499649974"
     },
     {
       "id": "node:8526209095",
@@ -214554,19 +214593,6 @@
       "horaires": "Mo-Sa 07:30-13:00, Mo-Fr 16:00-19:45, Sa 16:00-19:30, Su 08:00-13:30; Th off",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7367750513"
-    },
-    {
-      "id": "node:1788263966",
-      "nom": "Le Petit Gourmand",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.2257241,
-      "longitude": 0.1291157,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/1788263966"
     },
     {
       "id": "node:1789752846",
@@ -221407,19 +221433,6 @@
       "osm_url": "https://www.openstreetmap.org/node/10111411549"
     },
     {
-      "id": "node:598984768",
-      "nom": "Le petit casino",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.6053906,
-      "longitude": 3.8825726,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/598984768"
-    },
-    {
       "id": "node:9918947509",
       "nom": "Le petit fournil",
       "adresse": "",
@@ -222354,6 +222367,19 @@
       "horaires": "Mo-Su 06:30-21:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9859997747"
+    },
+    {
+      "id": "node:601607185",
+      "nom": "Les 2 Boulangers (Julienne Et Vincent)",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.9083703,
+      "longitude": 1.9706148,
+      "telephone": "+33 9 86 70 54 67",
+      "horaires": "Mo-Tu 06:00-19:30; Fr-Sa 06:00-19:30; Su 06:00-13:15",
+      "site": "https://les2boulangers.com/",
+      "osm_url": "https://www.openstreetmap.org/node/601607185"
     },
     {
       "id": "node:7024430244",
@@ -236682,6 +236708,19 @@
       "osm_url": "https://www.openstreetmap.org/node/2300459980"
     },
     {
+      "id": "node:14475505195",
+      "nom": "Maison Bécam",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 49.1652887,
+      "longitude": -0.3071348,
+      "telephone": "",
+      "horaires": "06:30-19:45",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14475505195"
+    },
+    {
       "id": "node:14471956900",
       "nom": "Maison Bécam",
       "adresse": "",
@@ -247563,6 +247602,19 @@
       "osm_url": "https://www.openstreetmap.org/node/1317169003"
     },
     {
+      "id": "node:6461378119",
+      "nom": "Maison du Pain",
+      "adresse": "10, Rue Alexandre Jenvret",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.5653685,
+      "longitude": -1.6259886,
+      "telephone": "+33 9 73 12 86 32",
+      "horaires": "Mon, Tue,Thu,Fri,Sat 06:30-19:30 - Sun 07:00-18:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/6461378119"
+    },
+    {
       "id": "node:12806321121",
       "nom": "Maison du Pain",
       "adresse": "152, Rue du Maréchal de Lattre de Tassigny",
@@ -254984,6 +255036,19 @@
       "horaires": "Mo-Sa 08:00-20:00",
       "site": "https://boulangeries.marieblachere.com/fr/france-FR/7016/marie-blachere-ste-foy-les-lyon/details",
       "osm_url": "https://www.openstreetmap.org/node/14105580844"
+    },
+    {
+      "id": "node:14477278027",
+      "nom": "Marie Blachère",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.8215879,
+      "longitude": 4.7676222,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14477278027"
     },
     {
       "id": "way:65260202",
@@ -278342,7 +278407,7 @@
       "latitude": 43.5856769,
       "longitude": 1.44716,
       "telephone": "+33 5 61 47 71 45",
-      "horaires": "Mo-Su 07:00-20:30",
+      "horaires": "Mo-Su 07:00-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/5178487331"
     },
@@ -278368,7 +278433,7 @@
       "latitude": 43.95620344,
       "longitude": 1.22848212,
       "telephone": "+33 5 63 20 36 56",
-      "horaires": "Mo-Su 06:30-20:30",
+      "horaires": "Mo-Su 06:30-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.secretsdepains.fr/",
       "osm_url": "https://www.openstreetmap.org/way/206120678"
     },
@@ -283924,19 +283989,6 @@
       "osm_url": "https://www.openstreetmap.org/node/3271076968"
     },
     {
-      "id": "way:84450587",
-      "nom": "Vianney Degruson",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 50.64557986666667,
-      "longitude": 3.0564781,
-      "telephone": "",
-      "horaires": "Tu-Sa 07:00-19:30; Su 07:30-13:30",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/way/84450587"
-    },
-    {
       "id": "node:8044280377",
       "nom": "Vibert",
       "adresse": "",
@@ -287299,7 +287351,7 @@
       "latitude": 43.6144253,
       "longitude": 1.2736714,
       "telephone": "+33 5 34 59 15 62",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1752543552"
     },
@@ -295112,7 +295164,7 @@
       "latitude": 43.6999837,
       "longitude": 6.9865144,
       "telephone": "+33 6 31 51 83 12",
-      "horaires": "",
+      "horaires": "Tu,Th,Fr 08:00-13:00,16:00-19:00; We,Sa 08:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2368367750"
     },
@@ -296802,7 +296854,7 @@
       "latitude": 43.2030584,
       "longitude": 2.7621455,
       "telephone": "+33 4 68 40 79 78",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/9272654302"
     },
@@ -297284,7 +297336,7 @@
       "longitude": 3.3595954,
       "telephone": "+33 5 81 55 25 45",
       "horaires": "",
-      "site": "",
+      "site": "https://boulangerie-lesdelices.fr/",
       "osm_url": "https://www.openstreetmap.org/node/4711461127"
     },
     {
@@ -305785,7 +305837,7 @@
       "latitude": 45.1306878,
       "longitude": 1.2950243,
       "telephone": "+33 5 53 50 25 52",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/12334465853"
     },
@@ -311895,7 +311947,7 @@
       "latitude": 43.5534871,
       "longitude": 1.4039446,
       "telephone": "+33 5 34 46 54 42",
-      "horaires": "Mo-Fr 06:30-14:00",
+      "horaires": "Mo-Fr 06:30-14:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13573010701"
     },
@@ -312142,7 +312194,7 @@
       "latitude": 43.6210989,
       "longitude": 1.4247617,
       "telephone": "+33 5 61 13 46 51",
-      "horaires": "Mo-Su 07:00-20:30",
+      "horaires": "Mo-Su 07:00-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1311630036"
     },
@@ -312428,7 +312480,7 @@
       "latitude": 43.5948176,
       "longitude": 1.4124174,
       "telephone": "+33 5 34 64 97 26",
-      "horaires": "Mo-Su 06:30-20:30",
+      "horaires": "Mo-Su 06:30-20:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1757187293"
     },
@@ -312766,7 +312818,7 @@
       "latitude": 43.6003118,
       "longitude": 1.2460697,
       "telephone": "+33 5 34 52 82 27",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2721538841"
     },
@@ -313065,7 +313117,7 @@
       "latitude": 43.6344779,
       "longitude": 1.3948289,
       "telephone": "+33 5 34 56 91 60",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/6262002566"
     },
@@ -313260,7 +313312,7 @@
       "latitude": 43.7624675,
       "longitude": -0.0302789,
       "telephone": "+33 5 62 08 23 22",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://secretsdepains.fr/",
       "osm_url": "https://www.openstreetmap.org/node/4833572849"
     },
@@ -313416,7 +313468,7 @@
       "latitude": 43.6128511,
       "longitude": 1.087736,
       "telephone": "+33562597243",
-      "horaires": "Mo 07:00-20:00; We-Su 07:00-20:00",
+      "horaires": "Mo 07:00-20:00; We-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/1391671044"
     },
@@ -314869,8 +314921,8 @@
       "adresse": "10, Place de la République, 33410, CADILLAC",
       "code_postal": "33410",
       "commune": "CADILLAC",
-      "latitude": 44.6369632,
-      "longitude": -0.3207667,
+      "latitude": 44.6369837,
+      "longitude": -0.3207298,
       "telephone": "",
       "horaires": "Tu-Fr 06:30-19:30; Sa 06:30-13:30,14:30-19:30; Su 06:30-13:00",
       "site": "",
@@ -315028,7 +315080,7 @@
       "latitude": 44.8977071,
       "longitude": -0.2099364,
       "telephone": "+33 5 57 51 59 60",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13630204202"
     },
@@ -318788,19 +318840,6 @@
       "horaires": "fermeture estivale 10-24 août",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/5890042295"
-    },
-    {
-      "id": "node:2861556325",
-      "nom": "Oscar",
-      "adresse": "35000, Rennes",
-      "code_postal": "35000",
-      "commune": "Rennes",
-      "latitude": 48.1093326,
-      "longitude": -1.6658635,
-      "telephone": "",
-      "horaires": "Mo-Fr 07:15-19:15; Sa 08:15-13:15",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2861556325"
     },
     {
       "id": "node:3938077171",
@@ -324258,7 +324297,7 @@
       "latitude": 43.8817993,
       "longitude": -0.4872587,
       "telephone": "+33 5 58 52 69 33",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/7747158324"
     },
@@ -330256,32 +330295,6 @@
       "osm_url": "https://www.openstreetmap.org/node/5297579505"
     },
     {
-      "id": "node:9922260653",
-      "nom": "L'atelier Papilles",
-      "adresse": "44, Avenue de Verdun, 45800, Saint-Jean-de-Braye",
-      "code_postal": "45800",
-      "commune": "Saint-Jean-de-Braye",
-      "latitude": 47.9181377,
-      "longitude": 1.9812127,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/9922260653"
-    },
-    {
-      "id": "node:601607185",
-      "nom": "Les 2 Boulangers (Julienne Et Vincent)",
-      "adresse": "115, Avenue Louis Joseph Soulas, 45800, Saint-Jean-de-Braye",
-      "code_postal": "45800",
-      "commune": "Saint-Jean-de-Braye",
-      "latitude": 47.9083703,
-      "longitude": 1.9706148,
-      "telephone": "+33 9 86 70 54 67",
-      "horaires": "Mo-Tu 06:00-19:30; Fr-Sa 06:00-19:30; Su 06:00-13:15",
-      "site": "https://les2boulangers.com/",
-      "osm_url": "https://www.openstreetmap.org/node/601607185"
-    },
-    {
       "id": "node:11545862251",
       "nom": "Les Délices de Saint-Jean",
       "adresse": "55, Rue du Pont Bordeau, 45800, Saint-Jean-de-Braye",
@@ -333725,6 +333738,19 @@
       "horaires": "Mo-Sa 06:30-19:30; Su,PH off",
       "site": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-dizier-bettancourt/",
       "osm_url": "https://www.openstreetmap.org/node/12917018342"
+    },
+    {
+      "id": "node:12920132497",
+      "nom": "Boulangerie Ange",
+      "adresse": "7, Avenue Pierre Bérégovoy, 52100, Saint-Dizier",
+      "code_postal": "52100",
+      "commune": "Saint-Dizier",
+      "latitude": 48.6280844,
+      "longitude": 4.9595517,
+      "telephone": "+33 3 25 09 34 32",
+      "horaires": "Mo-Sa 06:30-19:30",
+      "site": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-dizier/",
+      "osm_url": "https://www.openstreetmap.org/node/12920132497"
     },
     {
       "id": "node:8151130512",
@@ -339577,6 +339603,19 @@
       "osm_url": "https://www.openstreetmap.org/node/2300170109"
     },
     {
+      "id": "way:84450587",
+      "nom": "Vianney Degruson",
+      "adresse": "102, Rue Saint-André, 59800",
+      "code_postal": "59800",
+      "commune": "",
+      "latitude": 50.64557986666667,
+      "longitude": 3.0564781,
+      "telephone": "0320559910",
+      "horaires": "Tu-Sa 07:00-19:30; Su 07:30-13:30",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/way/84450587"
+    },
+    {
       "id": "node:4915988521",
       "nom": "Cœur d'épis",
       "adresse": "102, Boulevard Vauban, 59800, Lille",
@@ -342393,7 +342432,7 @@
       "latitude": 43.4474801,
       "longitude": -1.5728116,
       "telephone": "+33 5 59 41 19 37",
-      "horaires": "Mo-Su 06:30-21:00",
+      "horaires": "Mo-Su 06:30-21:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/7028986058"
     },
@@ -357414,14 +357453,14 @@
     },
     {
       "id": "node:3623282842",
-      "nom": "Saines Saveurs",
+      "nom": "Union",
       "adresse": "2, Rue de Bazeilles, 75005, Paris",
       "code_postal": "75005",
       "commune": "Paris",
       "latitude": 48.8390673,
       "longitude": 2.3500499,
       "telephone": "+33 1 47 07 35 40",
-      "horaires": "Mo,Tu,Th-Su 07:00-20:00",
+      "horaires": "Mo-Sa 08:00-20:00",
       "site": "https://www.parisv2.saines-saveurs.fr/fr,1,11872.html",
       "osm_url": "https://www.openstreetmap.org/node/3623282842"
     },
@@ -359605,7 +359644,7 @@
       "latitude": 48.8586425,
       "longitude": 2.2754425,
       "telephone": "09 61 35 08 13",
-      "horaires": "Mo-Sa 07:00-20:00",
+      "horaires": "Mo-Sa 07:00-20:00 Sun : 08:00 - 14:00",
       "site": "https://www.instagram.com/bopain.paris",
       "osm_url": "https://www.openstreetmap.org/node/6448502651"
     },
@@ -365642,6 +365681,19 @@
       "osm_url": "https://www.openstreetmap.org/node/1898757942"
     },
     {
+      "id": "node:2713680891",
+      "nom": "Boulangerie du Lycée international",
+      "adresse": "29ter, Rue de la Croix de Fer, 78100, Saint-Germain-en-Laye",
+      "code_postal": "78100",
+      "commune": "Saint-Germain-en-Laye",
+      "latitude": 48.8983691,
+      "longitude": 2.064281,
+      "telephone": "+33 9 54 19 60 13 (+33 1 30 61 11 19)",
+      "horaires": "Mo-Fr 07:00-19:30",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/2713680891"
+    },
+    {
       "id": "node:1831360055",
       "nom": "Chez Angelica",
       "adresse": "27, Rue de L'Aurore, 78100, Saint-Germain-en-Laye",
@@ -365692,19 +365744,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1925612259"
-    },
-    {
-      "id": "node:2713680891",
-      "nom": "La Mie Delice",
-      "adresse": "29ter, Rue de la Croix de Fer, 78100, Saint-Germain-en-Laye",
-      "code_postal": "78100",
-      "commune": "Saint-Germain-en-Laye",
-      "latitude": 48.8983691,
-      "longitude": 2.064281,
-      "telephone": "+33 1 30 61 11 19",
-      "horaires": "Fr-We 07:00-13:30,15:30-19:30",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/2713680891"
     },
     {
       "id": "node:1898757389",
@@ -368809,7 +368848,7 @@
       "latitude": 43.9212825,
       "longitude": 2.1666965,
       "telephone": "+33 5 82 08 06 47",
-      "horaires": "Mo-Su 07:30-19:30",
+      "horaires": "Mo-Su 07:30-19:30; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/9083125629"
     },
@@ -368822,7 +368861,7 @@
       "latitude": 43.9341746,
       "longitude": 2.1466881,
       "telephone": "+33 5 63 46 20 18",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://www.lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/11153189787"
     },
@@ -368861,7 +368900,7 @@
       "latitude": 43.92849041666667,
       "longitude": 2.1943444,
       "telephone": "+33 5 63 45 03 78",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/864658530"
     },
@@ -369212,7 +369251,7 @@
       "latitude": 44.0354462,
       "longitude": 1.1137354,
       "telephone": "+33 5 63 32 43 32",
-      "horaires": "Mo-Su 07:00-20:00",
+      "horaires": "Mo-Su 07:00-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/872734232"
     },
@@ -369373,6 +369412,19 @@
       "osm_url": "https://www.openstreetmap.org/way/220757262"
     },
     {
+      "id": "node:9786789186",
+      "nom": "Emile et Milly",
+      "adresse": "49, Avenue M. Lacassagne, 82240, Septfonds",
+      "code_postal": "82240",
+      "commune": "Septfonds",
+      "latitude": 44.1768428,
+      "longitude": 1.6194771,
+      "telephone": "+33 5 63 31 23 98",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
+      "site": "https://www.lapanetiere.fr/",
+      "osm_url": "https://www.openstreetmap.org/node/9786789186"
+    },
+    {
       "id": "node:2551014129",
       "nom": "Boulangerie Maison Bourdette",
       "adresse": "2C, Route de Montech, 82290, Meauzac",
@@ -369394,7 +369446,7 @@
       "latitude": 44.1543958,
       "longitude": 1.5298076,
       "telephone": "+33 5 82 17 00 32",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13381148614"
     },
@@ -369459,7 +369511,7 @@
       "latitude": 43.9130402,
       "longitude": 1.3138995,
       "telephone": "+33 5 63 02 36 76",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/6501987848"
     },
@@ -373970,7 +374022,7 @@
       "latitude": 45.8385501,
       "longitude": 1.2321185,
       "telephone": "+33 5 64 72 43 32",
-      "horaires": "Mo-Su 06:30-20:00",
+      "horaires": "Mo-Su 06:30-20:00; 2026 Dec 24,2026 Dec 31 06:30-19:00; 2026 Dec 25 06:30-14:00",
       "site": "https://lapanetiere.fr/",
       "osm_url": "https://www.openstreetmap.org/node/13576197201"
     },
