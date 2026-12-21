@@ -605,6 +605,7 @@ node:12395836482;Au Fournil de Bourbourg;;;;50.9474075;2.195895;;;;https://www.o
 node:6256811847;Au Fournil de Cap nord;;;;47.1032798;2.4108295;;;;https://www.openstreetmap.org/node/6256811847
 node:4326497523;Au Fournil de Carole & Jean-Luc;;;;47.0859206;3.1928604;;;;https://www.openstreetmap.org/node/4326497523
 node:11056597250;Au Fournil de Charles et Mélanie;;;;50.2748921;3.9729568;;;;https://www.openstreetmap.org/node/11056597250
+node:14504555199;Au Fournil de Clary;;;;50.0790047;3.4003479;;;;https://www.openstreetmap.org/node/14504555199
 node:3441421600;Au Fournil de Denney;;;;47.6531462;6.8952037;;;;https://www.openstreetmap.org/node/3441421600
 node:9859792053;Au Fournil de Diderot;;;;47.8604594;5.3335909;;;;https://www.openstreetmap.org/node/9859792053
 node:3016002822;Au Fournil de Francis;;;;47.6870321;6.9549282;;;;https://www.openstreetmap.org/node/3016002822
@@ -647,6 +648,7 @@ node:2870672159;Au Fournil de la Place;;;;50.6418749;2.6383728;;;;https://www.op
 way:75291554;Au Fournil de la Place;123, Place de l'Église;;;47.079202128571424;-0.27345102857142856;;;;https://www.openstreetmap.org/way/75291554
 node:8422624342;Au Fournil de la Ria;;;;47.6774807;-3.2039241;;"Jan-Jun, Sep-Dec: Mo, Tu, Th, Fr, Sa, Su 08:30-19:30; We off; Jul-Aug: Mo-Su 08:30-19:30";;https://www.openstreetmap.org/node/8422624342
 node:9332491476;Au Fournil des 2 Frères;;;;43.2889866;-0.3882493;;;;https://www.openstreetmap.org/node/9332491476
+node:7252440487;Au Fournil des 2 Ponts;58, Rue du Général de Gaulle;;;50.6399418;2.6402826;;;;https://www.openstreetmap.org/node/7252440487
 node:6180421815;Au Fournil des Délices;;;;50.6525222;3.0158;+33 3 20 92 47 10;"Mo off; Tu-Fr 06:30-12:30,15:00-19:00; Sa 06:30-12:30,16:00-19:00; Su 07:00-12:00";;https://www.openstreetmap.org/node/6180421815
 node:11538082798;Au Fournil des Flandres;;;;50.7870786;2.4606888;;;;https://www.openstreetmap.org/node/11538082798
 node:4131425490;Au Fournil des Gourmands;;;;47.9675401;0.2029188;;"Mo-Fr 07:00-14:00,15:00-19:30; Sa 07:00-14:00,15:00-19:00";;https://www.openstreetmap.org/node/4131425490
@@ -1283,6 +1285,7 @@ node:3157665121;Autant de Pains;57, Avenue Jean Jaurès;;;44.9376713;4.8962238;+
 node:6560715277;Autant de pains;;;;44.0540081;4.8351192;;;;https://www.openstreetmap.org/node/6560715277
 node:2241565134;Autant de pains;;;;45.0541682;4.9274403;;Tu-Su 06:00-20:00;;https://www.openstreetmap.org/node/2241565134
 node:1766209274;Autour du Pain;5, Place des Quatre Frères Le Blouch;;;47.5256251;-2.6476292;;;;https://www.openstreetmap.org/node/1766209274
+node:4596418342;Autour du Pain;;;;47.871124;1.9042225;+33 954503521;Mo-Sa 07:00-20:00;;https://www.openstreetmap.org/node/4596418342
 node:4298777290;Autour du Pain...;3, Rue de Kergornet;;;47.8039606;-3.4421157;;;;https://www.openstreetmap.org/node/4298777290
 way:1333726598;Autour du pain;;;;48.9436315;3.1224820333333336;;;;https://www.openstreetmap.org/way/1333726598
 node:2995412888;Autret;;;;48.5197544;-3.9461295;;07:00-13:00,16:00-19:00;;https://www.openstreetmap.org/node/2995412888
@@ -2957,6 +2960,7 @@ node:3561932208;Boulangerie Brianti;;;;47.0638778;4.8172181;;"Mo-We, Fr-Sa 05:30
 node:12536351127;Boulangerie Brice;;;;50.669923;3.1861699;;;;https://www.openstreetmap.org/node/12536351127
 node:9631184237;Boulangerie Brier;;;;50.6536219;3.0527441;;;;https://www.openstreetmap.org/node/9631184237
 way:76917020;Boulangerie Brin;19, Rue François Nicolas;;;46.9221528375;-0.9642859500000001;;"Mo-Tu 07:00-13:30, 15:30-19:30; Th-Sa 07:00-13:30, 15:30-19:30; Su 07:00-13:00";https://boulangerie-brin.jimdosite.com;https://www.openstreetmap.org/way/76917020
+node:8647671952;Boulangerie Brioulé;;;;43.2912365;-0.3856159;;;;https://www.openstreetmap.org/node/8647671952
 way:49651646;Boulangerie Brizard Vallee;;;;48.33333780833333;-1.5365618;;"Tu-Sa 07:00-13:30,15:00-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/way/49651646
 node:1786382158;Boulangerie Brochet JM;;;;47.0274074;5.5551381;;;;https://www.openstreetmap.org/node/1786382158
 way:208696858;Boulangerie Broglia;;;;47.30468228571429;6.604425142857143;;;;https://www.openstreetmap.org/way/208696858
@@ -3592,6 +3596,7 @@ node:3750230057;Boulangerie Kammer;;;;45.5460104;3.2492308;;;;https://www.openst
 node:13330142597;Boulangerie Kasimir;;;;48.6188373;2.4331887;+33169363182;Mo-Su 07:00-20:30;;https://www.openstreetmap.org/node/13330142597
 node:3058116406;Boulangerie Kasprzak;22, Rue Carnot;;;49.1994855;3.5162292;+33 3 23 82 24 14;"Mo-We,Fr-Sa 06:00-19:00; Su 06:30-13:00; Th off";;https://www.openstreetmap.org/node/3058116406
 node:2353674506;Boulangerie Kattalin Gorri;;;;43.3719982;-1.7735005;;;;https://www.openstreetmap.org/node/2353674506
+node:7466143197;Boulangerie Katy et Frederic;;;;47.9108672;1.9084335;+33 2 38 53 02 60;Mo-Sa 06:30-19:15;https://boulangeriekatyetfrederic.fr;https://www.openstreetmap.org/node/7466143197
 node:1599630875;Boulangerie Kauffmann;;;;47.7700938;7.3187721;;;;https://www.openstreetmap.org/node/1599630875
 node:6412930607;Boulangerie Kayser;;;;45.7745948;4.8311663;+33 4 78 98 74 65;07:00-20:00;https://www.maison-kayser.com/bourse/fr/boulangeries/100003005-croix-rousse.html;https://www.openstreetmap.org/node/6412930607
 node:2854444559;Boulangerie Keil;;;;48.5848651;7.7739472;+33 3 88 61 82 93;"Tu-Fr 06:30-19:00; Sa 06:30-13:00; Su 07:30-12:00";https://www.maison-keil.fr/;https://www.openstreetmap.org/node/2854444559
@@ -3854,7 +3859,7 @@ node:6412802315;Boulangerie Louise;116, Rue Jules Guesde;;;50.6366913;3.12252;+3
 node:6540918785;Boulangerie Louise;Avenue de la Liberté;;;50.4525468;3.5888852;+33 3 27 33 09 10;"Mo-Sa 07:00-20:00; Su off";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-conde-sur-lescaut/;https://www.openstreetmap.org/node/6540918785
 node:6685418753;Boulangerie Louise;Rue Léon Blum;;;50.4774809;2.6789049;+33 9 67 25 12 75;"Mo-Sa 06:30-19:00; Su 07:00-18:00";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-noeux-mines/;https://www.openstreetmap.org/node/6685418753
 node:7036928259;Boulangerie Louise;Rue Copernic;;;50.3003605;2.7338684;+33 3 21 15 24 17;"Mo-Sa 08:00-19:30; Su off";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-arras/;https://www.openstreetmap.org/node/7036928259
-node:7087488075;Boulangerie Louise;Avenue Roger Salengro;;;50.2932926;2.7927281;+33 3 21 71 17 19;"Mo-Sa 06:30-19:30; Su off";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-saint-laurent-blangy/;https://www.openstreetmap.org/node/7087488075
+node:7087488075;Boulangerie Louise;;;;50.2932926;2.7927281;+33 3 21 71 17 19;"Mo-Sa 06:30-19:30; Su off";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-saint-laurent-blangy/;https://www.openstreetmap.org/node/7087488075
 node:7274295088;Boulangerie Louise;;;;50.1519773;3.2217397;+33 9 66 91 97 54;Mo-Sa 06:30-19:30;https://www.boulangerielouise.com/boulangerie/boulangerie-louise-cambrai/;https://www.openstreetmap.org/node/7274295088
 node:7397634457;Boulangerie Louise;;;;50.2696115;2.8003845;+33 3 21 59 33 08;"Mo-Sa 07:30-19:30; Su closed";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-beaurains/;https://www.openstreetmap.org/node/7397634457
 node:8041859073;Boulangerie Louise;Rue de Lille;;;50.7673673;3.122444;+33 9 67 09 61 58;"Mo-Sa 07:00-19:00; Su off";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-halluin/;https://www.openstreetmap.org/node/8041859073
@@ -3893,6 +3898,7 @@ node:11936647083;Boulangerie Ludovic Labat;;;;45.5695071;0.559748;;;;https://www
 node:8516170117;Boulangerie Lumeau;;;;46.5657609;0.8642342;+33 5 49 48 01 46;"Mo-Su 06:00-18:00; We off";;https://www.openstreetmap.org/node/8516170117
 node:14109623753;Boulangerie Luzet;;;;50.3016687;3.9145183;;;;https://www.openstreetmap.org/node/14109623753
 node:10858554749;Boulangerie Léo Adam;30, Place du Commandant Louis Daudré;;;49.9293539;2.9340452;;"Mo off; Tu-Sa 06:00-20:00; Su 07:00-16:00";;https://www.openstreetmap.org/node/10858554749
+node:9230992867;Boulangerie Léon;;;;48.188518;6.953506;;;;https://www.openstreetmap.org/node/9230992867
 node:6148477382;Boulangerie Léonard;;;;45.7000037;4.9427298;;"Mo-Fr 06:30-19:30; Sa 07:00-14:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/6148477382
 node:8558418549;Boulangerie L’Étoile du Berger;;;;48.7526819;2.3028282;;"Tu,Th 06:30-20:00; We,Fr-Sa 07:00-20:00; Su 06:30-19:00";https://www.letoileduberger.fr;https://www.openstreetmap.org/node/8558418549
 node:7026738030;Boulangerie M&C;;;;46.4047953;-0.7643867;+33 2 51 50 46 72;;;https://www.openstreetmap.org/node/7026738030
@@ -4928,7 +4934,6 @@ node:9924687821;Boulangerie Pâtisserie Teulier;;;;43.5038264;-1.5029249;;"Tu-Sa
 node:1406895123;Boulangerie Pâtisserie Thierry Constant;;;;45.6614867;3.2081713;;;;https://www.openstreetmap.org/node/1406895123
 node:7997662029;Boulangerie Pâtisserie Thom et Flo;;;;45.5784985;5.9555782;;"Tu-Sa 06:30-13:00,15:00-19:00; Su 06:30-12:30";;https://www.openstreetmap.org/node/7997662029
 node:13305054444;Boulangerie Pâtisserie Thomas Nempo;;;;50.9014347;2.5484785;;;;https://www.openstreetmap.org/node/13305054444
-node:9230992867;Boulangerie Pâtisserie Tisserand;;;;48.188518;6.953506;;;;https://www.openstreetmap.org/node/9230992867
 node:4558945165;Boulangerie Pâtisserie Tisset;;;;48.5236874;5.1035197;;;;https://www.openstreetmap.org/node/4558945165
 node:654547704;Boulangerie Pâtisserie Traiteur Chocolaterie;;;;45.7846893;4.8367313;;;;https://www.openstreetmap.org/node/654547704
 node:6430996185;Boulangerie Pâtisserie Traiteur Christophe De Jésus;;;;45.4182878;3.2867329;+33 4 73 54 26 61;"Mo,Th-Fr 06:30-12:30,16:30-19:00; Tu,Sa-Su 06:30-12:30,13:30-20:00";;https://www.openstreetmap.org/node/6430996185
@@ -6080,7 +6085,6 @@ node:8158727198;Boulangerie sans nom;;;;44.7788241;-0.6099833;;;;https://www.ope
 node:8195364315;Boulangerie sans nom;;;;43.6197749;-0.7806537;;;;https://www.openstreetmap.org/node/8195364315
 node:8566696117;Boulangerie sans nom;;;;44.8557542;-0.1142435;;;;https://www.openstreetmap.org/node/8566696117
 node:8566824221;Boulangerie sans nom;;;;44.8542027;-0.0515487;;;;https://www.openstreetmap.org/node/8566824221
-node:8647671952;Boulangerie sans nom;;;;43.2912365;-0.3856159;;;;https://www.openstreetmap.org/node/8647671952
 node:8653242714;Boulangerie sans nom;;;;43.3793265;-0.4557958;;;;https://www.openstreetmap.org/node/8653242714
 node:8725144276;Boulangerie sans nom;;;;45.4134509;0.3842761;;;;https://www.openstreetmap.org/node/8725144276
 node:8942171024;Boulangerie sans nom;;;;44.9972977;-0.6880963;;;;https://www.openstreetmap.org/node/8942171024
@@ -8015,7 +8019,6 @@ node:14063581449;Boulangerie sans nom;;;;44.3239797;3.5946662;;;;https://www.ope
 node:14094141517;Boulangerie sans nom;;;;44.5193918;3.6345449;;Tu,Fr 09:00-09:05;;https://www.openstreetmap.org/node/14094141517
 node:14096913570;Boulangerie sans nom;;;;43.3121086;3.4170741;;;;https://www.openstreetmap.org/node/14096913570
 node:14096913572;Boulangerie sans nom;;;;43.3126864;3.4191488;;;;https://www.openstreetmap.org/node/14096913572
-node:14491651501;Boulangerie sans nom;;;;43.1071878;3.0859881;;;;https://www.openstreetmap.org/node/14491651501
 way:60795513;Boulangerie sans nom;;;;43.6896055875;3.80786315;;;;https://www.openstreetmap.org/way/60795513
 way:73684963;Boulangerie sans nom;;;;44.17064988;4.4461128599999995;;;;https://www.openstreetmap.org/way/73684963
 way:76248900;Boulangerie sans nom;;;;42.7690247;2.65363534;;;;https://www.openstreetmap.org/way/76248900
@@ -8041,7 +8044,7 @@ node:2911742138;Boulangerie sans nom;;;;45.2907698;1.4383402;;;;https://www.open
 node:3116475725;Boulangerie sans nom;;;;45.7114208;1.6010434;;;;https://www.openstreetmap.org/node/3116475725
 node:3389009308;Boulangerie sans nom;;;;46.201395;1.8288785;;;;https://www.openstreetmap.org/node/3389009308
 node:4365920792;Boulangerie sans nom;;;;45.196299;1.970382;;;;https://www.openstreetmap.org/node/4365920792
-node:4375627426;Boulangerie sans nom;;;;45.2727804;2.0325365;;;;https://www.openstreetmap.org/node/4375627426
+node:4375627426;Boulangerie sans nom;;;;45.2727662;2.0324332;;;;https://www.openstreetmap.org/node/4375627426
 node:4395659198;Boulangerie sans nom;;;;45.1578119;1.5535227;;;;https://www.openstreetmap.org/node/4395659198
 node:5065128123;Boulangerie sans nom;;;;45.354633;1.9789809;;;;https://www.openstreetmap.org/node/5065128123
 node:5208130372;Boulangerie sans nom;;;;45.4320278;1.7043834;;;;https://www.openstreetmap.org/node/5208130372
@@ -8576,7 +8579,6 @@ node:1874209894;Boulangerie sans nom;;;;47.1440115;-1.6925158;;;;https://www.ope
 node:1937335831;Boulangerie sans nom;;;;47.231684;-1.2187734;;;;https://www.openstreetmap.org/node/1937335831
 node:1944406049;Boulangerie sans nom;;;;47.664009;-0.5720085;;;;https://www.openstreetmap.org/node/1944406049
 node:1974865169;Boulangerie sans nom;;;;48.3958743;0.0871221;;;;https://www.openstreetmap.org/node/1974865169
-node:1989299530;Boulangerie sans nom;;;;47.8290067;0.2741961;;;;https://www.openstreetmap.org/node/1989299530
 node:2008851803;Boulangerie sans nom;;;;48.2263416;-0.930249;;;;https://www.openstreetmap.org/node/2008851803
 node:2008894926;Boulangerie sans nom;;;;48.226913;-0.929765;;;;https://www.openstreetmap.org/node/2008894926
 node:2150116682;Boulangerie sans nom;;;;46.7744769;-1.2279407;;;;https://www.openstreetmap.org/node/2150116682
@@ -8694,7 +8696,6 @@ node:12061576793;Boulangerie sans nom;;;;46.3339622;-1.3041969;;;;https://www.op
 node:12496254394;Boulangerie sans nom;;;;46.7684957;-1.5104697;;;;https://www.openstreetmap.org/node/12496254394
 node:12864780794;Boulangerie sans nom;;;;48.2388298;-0.619812;;;;https://www.openstreetmap.org/node/12864780794
 node:12864780795;Boulangerie sans nom;;;;48.3069232;-0.4958286;;;;https://www.openstreetmap.org/node/12864780795
-node:12878724685;Boulangerie sans nom;;;;47.8875989;0.2690255;;;;https://www.openstreetmap.org/node/12878724685
 node:12948860022;Boulangerie sans nom;;;;46.6519619;-0.6825714;;;;https://www.openstreetmap.org/node/12948860022
 node:13069759122;Boulangerie sans nom;;;;48.0258515;0.3330271;;;;https://www.openstreetmap.org/node/13069759122
 node:13307310294;Boulangerie sans nom;;;;48.0477914;0.4150142;;"Tu-Fr 06:30-13:30,15:00-19:00; Sa 06:30-18:30; Su 06:30-13:00";;https://www.openstreetmap.org/node/13307310294
@@ -9899,6 +9900,7 @@ node:3594060409;Briocherie Lelong;;;;47.3897207;0.6926938;;Mo-Sa 08:00-19:00;;ht
 node:6790885768;Briocherie du Gois;27, Rue de Nantes;;;46.9185479;-2.0444602;+33 2 51 39 53 61;Mo-Sa 06:30-19:00;;https://www.openstreetmap.org/node/6790885768
 node:4059435489;Briocherie du Lac;;;;47.0636312;2.398255;;;;https://www.openstreetmap.org/node/4059435489
 node:5641169598;Brioches Fonteneau Le Magasin;104, Rue Marie Curie;;;46.9562217;-1.3535821;;;;https://www.openstreetmap.org/node/5641169598
+node:9780876674;Briochette;;;;48.8541576;2.3235206;;;;https://www.openstreetmap.org/node/9780876674
 node:1429604977;Briochette et Compagnie;;;;48.8358292;2.2784139;;;;https://www.openstreetmap.org/node/1429604977
 node:14057889401;Brise & Gourmandes;12, Route de Paimpol;;;48.7502385;-2.9863271;;;;https://www.openstreetmap.org/node/14057889401
 node:1951638640;Brisse;;;;46.9259503;1.3382491;;;https://www.boulangerie-brisse.fr/;https://www.openstreetmap.org/node/1951638640
@@ -10316,7 +10318,6 @@ node:6018175637;Chez les Tassins;87, Boulevard Charles Arnould;;;49.2668046;4.01
 node:13464799780;Chez les copains;;;;47.876911;-3.9154342;;Mo,Th,Fr,Sa 08:00-17:00, Su 08:00-13:00;;https://www.openstreetmap.org/node/13464799780
 way:78148031;Chez nous;;;;48.086445707692306;7.273745423076923;;"Tu-Sa 06:00-12:30; Su 07:00-12:00; Mo off";;https://www.openstreetmap.org/way/78148031
 node:600516170;Chiavanino;;;;47.249957;-0.0898718;;;;https://www.openstreetmap.org/node/600516170
-node:11122650705;Chibon;;;;45.8939649;6.8185681;+33 6 66 52 44 73;;https://m.facebook.com/people/Le-Pain-de-Chibon/100063572054335;https://www.openstreetmap.org/node/11122650705
 node:6722813724;Chocolat Pistache;;;;49.7481956;4.7246347;;;;https://www.openstreetmap.org/node/6722813724
 node:1559465886;Chocolat Pistache;;;;48.806479;2.235974;;Mo,Tu,Fr-Su 09:00-18:00;;https://www.openstreetmap.org/node/1559465886
 way:78250749;Chocolat Vanille;;;;50.28729897;2.74549098;;;;https://www.openstreetmap.org/way/78250749
@@ -10666,6 +10667,7 @@ node:913973135;Des Gâteaux et du Pain;89, Rue du Bac;;;48.8538348;2.3239294;;;;
 node:968924202;Des Gâteaux et du Pain;;;;48.8412244;2.3146196;;"Mo,We-Sa 09:00-19:30; Su 09:00-18:00";;https://www.openstreetmap.org/node/968924202
 node:3508155128;Des Gâteaux et du Pain;;;;45.820949;-0.7844466;;"Mo-We,Fr,Sa 07:00-13:00,16:00-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/node/3508155128
 node:11116026427;Des Listes;;;;45.5515039;3.2627969;;Mo-Sa 04:00-19:00;https://boulangeriedeslistes.fr;https://www.openstreetmap.org/node/11116026427
+node:4038587840;Des Reves et du Pain;;;;43.6102403;3.7842742;+33.4.67.02.08.17;Tu-Sa 07:00-19:00;;https://www.openstreetmap.org/node/4038587840
 node:1777462780;Des Sapins;;;;46.0320643;4.3113154;;;;https://www.openstreetmap.org/node/1777462780
 node:2417632247;Des idées gourmandes;6, Allées Marines;;;43.6392687;-1.431472;+33 5 59 41 89 63;"Mo-Sa 06:30-19:00; We off; Su 06:30-13:00";https://www.des-idees-gourmandes.com/;https://www.openstreetmap.org/node/2417632247
 node:9840921488;Des idées gourmandes;;;;43.6640379;-1.2802054;;;;https://www.openstreetmap.org/node/9840921488
@@ -11235,6 +11237,7 @@ node:4247037806;Fournier Sylvain;;;;47.869971;3.762714;;;;https://www.openstreet
 node:11049339354;Fournil;;;;45.0723956;4.0463824;;;;https://www.openstreetmap.org/node/11049339354
 node:3454627965;Fournil;;;;48.5981716;0.9152672;;;;https://www.openstreetmap.org/node/3454627965
 node:14345699687;Fournil;;;;42.6968256;2.9026276;+33 7 81 48 47 20;;;https://www.openstreetmap.org/node/14345699687
+node:14502446458;Fournil;;;;44.0089914;3.866505;06 51 10 96 43;;;https://www.openstreetmap.org/node/14502446458
 way:557788708;Fournil;;;;43.69936848;3.3172162800000002;;;;https://www.openstreetmap.org/way/557788708
 node:2089557478;Fournil;;;;43.9316845;5.6374939;;;;https://www.openstreetmap.org/node/2089557478
 node:1477603236;Fournil;;;;45.4136176;4.396389;+33 4 77 59 74 57;"Tu-Sa 05:00-20:00; Su 05:00-19:00";;https://www.openstreetmap.org/node/1477603236
@@ -11844,6 +11847,7 @@ node:6974684266;Jaubert;;;;43.2926305;-0.3781756;;;;https://www.openstreetmap.or
 node:6819168590;Jaulin;;;;46.2691435;-0.8736008;;;;https://www.openstreetmap.org/node/6819168590
 node:5986663105;Jaune;;;;48.8470358;2.3855326;;We-Fr 11:00-20:00;;https://www.openstreetmap.org/node/5986663105
 node:6128763194;Jean;;;;45.7126233;4.9725714;;Mo-Su;;https://www.openstreetmap.org/node/6128763194
+node:14491651501;Jean Alric;;;;43.1071878;3.0859881;;;;https://www.openstreetmap.org/node/14491651501
 node:14115340933;Jean Artisan Boulanger;;;;45.7716623;4.9669996;;;;https://www.openstreetmap.org/node/14115340933
 node:9865440129;Jean Baptiste Simon;;;;47.7457283;-3.3681209;+33 2 97 64 18 99;;;https://www.openstreetmap.org/node/9865440129
 node:3248061247;Jean Dit Talon;;;;43.6631967;4.6493561;+33 4 90 54 17 11;"Mo-Su 06:00-20:00; We off";;https://www.openstreetmap.org/node/3248061247
@@ -12075,7 +12079,6 @@ node:2433535934;L'Artisan;;;;48.6057108;-1.7104826;;Th-Tu 07:00-19:30;;https://w
 node:5010218002;L'Artisan;;;;48.827576;2.3494214;;We-Su 06:30-21:00;https://lartisanboulangeriepatisserietraiteur.eatbu.com/;https://www.openstreetmap.org/node/5010218002
 node:5046688748;L'Artisan;;;;48.9358937;2.3314457;;;;https://www.openstreetmap.org/node/5046688748
 node:6199040385;L'Artisan;;;;49.0229169;2.3642888;;;;https://www.openstreetmap.org/node/6199040385
-node:4038587840;L'Artisan;;;;43.6102403;3.7842742;+33467452039;Mo,Tu,Th,Fr 06:30-13:00,16:00-19:30, Sa,Su 07:00-13:00, Sa 16:00-19:30;;https://www.openstreetmap.org/node/4038587840
 node:983192108;L'Artisan;;;;47.214604;-1.572921;;Mo-Sa 06:30-20:00;;https://www.openstreetmap.org/node/983192108
 node:2898317179;L'Artisan;;;;45.6651682;6.3789493;;"Mo-Fr 06:00-19:00; Sa 07:00-13:00; Su 07:00-19:00";;https://www.openstreetmap.org/node/2898317179
 node:4346112055;L'Artisan;;;;45.7553268;4.8575176;+33 4 78 60 67 28;Mo-Fr 06:00-19:00, Sa 06:30-13:00;;https://www.openstreetmap.org/node/4346112055
@@ -12695,9 +12698,11 @@ node:7559614063;La Baguette des Ours;;;;47.4841426;6.8297576;;;;https://www.open
 node:5472466607;La Baguette du grand-père Bobet;;;;49.6369268;-1.6247457;;"Mo-Fr 07:00-19:00; Sa 07:00-18:00";;https://www.openstreetmap.org/node/5472466607
 node:7823824304;La Baguette d’Autrefois;;;;45.9612023;-1.3771197;;;;https://www.openstreetmap.org/node/7823824304
 node:1338445043;La Baguettine;9, Place de la Mairie;;;48.0694417;-2.7519467;+33 2 97 51 50 34;"Tu-Sa 07:00-19:00; Mo 07:00-12:45";;https://www.openstreetmap.org/node/1338445043
+node:14505355272;La Baguettine;36, Espace Ephyra;;;43.1149198;3.1063121;+33 4 68 32 06 21;;https://la-baguettine.fr/;https://www.openstreetmap.org/node/14505355272
 node:10734732106;La Baguettine;;;;50.3038719;4.1106665;;;;https://www.openstreetmap.org/node/10734732106
 node:9849062167;La Baguettine;;;;47.9611571;0.2000338;;closed;;https://www.openstreetmap.org/node/9849062167
 node:2321883004;La Baguettine d'Or;;;;48.8014072;2.3789919;;;;https://www.openstreetmap.org/node/2321883004
+node:14505165726;La Baguettine du port;20, Passage Barberousse;;;43.1103935;3.0948588;+33 4 68 32 06 21;;https://www.gruissan-mediterranee.com/restaurant-gruissan/la-baguettine-du-port/;https://www.openstreetmap.org/node/14505165726
 node:4199417397;La Bakery;5, Boulevard Gambetta;;;49.6544922;3.2950258;+33 3 23 52 80 98;"Mo-Sa 06:00-19:30; Su off";https://www.la-bakery.fr/;https://www.openstreetmap.org/node/4199417397
 node:5864153591;La Bandolaise;;;;43.1396995;5.7410454;;07:00-13:00;;https://www.openstreetmap.org/node/5864153591
 node:5865635244;La Bandolaise;;;;43.1363621;5.7547193;+33 4 94 29 41 67;Fr-We 07:00-14:00, 15:30-19:30;;https://www.openstreetmap.org/node/5865635244
@@ -14227,6 +14232,7 @@ node:7341138160;La Part des Anges;;;;45.6803381;-0.1777314;+33 5 45 82 65 08;;;h
 node:5972420827;La Passiflore;;;;48.9915461;2.0908493;;"Mo,We-Su 06:00-21:00; Tu off";;https://www.openstreetmap.org/node/5972420827
 node:3607797597;La Passion du Bon Pain;;;;48.7996209;2.3228549;+33 1 46 65 10 23;Su-Fr 06:30-20:30;;https://www.openstreetmap.org/node/3607797597
 node:11062126724;La Passion du Pain;Rue Général Boishardy;;;48.4024954;-2.5747492;;"Tu-Fr 07:00-13:30, 16:00-19:30; Sa 07:00-13:00, 16:00-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/node/11062126724
+node:13274091311;La Passion du Pain;;;;48.5217646;2.0196735;;;;https://www.openstreetmap.org/node/13274091311
 node:2288080252;La Pasta Loca;49, Avenue des Corbières;;;42.9947684;2.8148042;;;;https://www.openstreetmap.org/node/2288080252
 node:2838973002;La Pause;;;;48.8457648;2.3543932;;;;https://www.openstreetmap.org/node/2838973002
 node:11253615876;La Pause;;;;45.1490663;1.4936716;;;;https://www.openstreetmap.org/node/11253615876
@@ -15695,6 +15701,7 @@ node:9997857615;Le Fournil de Précigné;;;;47.7662264;-0.3245734;+33 2 43 95 40
 node:8176512870;Le Fournil de Prévert;35, Rue Jacques Prévert;;;44.843793;-0.6709985;;;;https://www.openstreetmap.org/node/8176512870
 node:4391765187;Le Fournil de Purpan;;;;43.6080415;1.3963366;;;;https://www.openstreetmap.org/node/4391765187
 node:10075927208;Le Fournil de Pézenas;;;;43.4556351;3.4235099;;;;https://www.openstreetmap.org/node/10075927208
+node:14504436420;Le Fournil de Quessy;;;;49.6701181;3.3011857;;;;https://www.openstreetmap.org/node/14504436420
 node:13461904806;Le Fournil de Queyssac;773, Route du Mortier;;;44.9275809;0.5151038;+33 6 29 15 24 15;Tu-Su 06:00-13:00;;https://www.openstreetmap.org/node/13461904806
 node:13786160672;Le Fournil de Raismes;;;;50.3896507;3.4866996;;;;https://www.openstreetmap.org/node/13786160672
 node:6049356360;Le Fournil de Rians;;;;43.6068119;5.7571145;;;;https://www.openstreetmap.org/node/6049356360
@@ -16095,7 +16102,7 @@ node:3812834853;Le Goût des Sens;;;;43.5348452;6.9329945;;;;https://www.openstr
 node:3202997626;Le Goût du Bon Pain;12 B, Rue François-Xavier Bichat;;;47.1107974;5.5073079;;;;https://www.openstreetmap.org/node/3202997626
 node:13092827339;Le Goût du Bonheur - Maison Gautier;;;;49.3607563;1.3567119;;;;https://www.openstreetmap.org/node/13092827339
 node:13909520085;Le Goût du Pain;;;;50.1168629;3.4122463;;;;https://www.openstreetmap.org/node/13909520085
-node:13753513226;Le Grain d'Or;;;;45.4445036;4.3974333;;05:00-22:00;;https://www.openstreetmap.org/node/13753513226
+node:13753513226;Le Grain d’Or;;;;45.4445324;4.3974544;;05:00-22:00;;https://www.openstreetmap.org/node/13753513226
 node:887163325;Le Grand Fournil de Nanterre;;;;48.8797701;2.2188005;;;;https://www.openstreetmap.org/node/887163325
 node:3269713062;Le Grand Siècle;;;;48.8780395;2.3934718;;;;https://www.openstreetmap.org/node/3269713062
 way:111764989;Le Grenier;;;;45.201487400000005;6.6979469499999995;+33 4 79 20 36 21;07:00-13:00,15:30-19:00;https://www.haute-maurienne-vanoise.com/ete/offres/le-grenier-la-norma-fr-ete-2304583/;https://www.openstreetmap.org/way/111764989
@@ -16133,7 +16140,7 @@ way:116475499;Le Lion Gourmand;;;;46.054625625;-0.9315601250000001;;"Mo-Sa 07:15
 node:4473002346;Le Loup Gourmand;;;;43.6137002;1.0830833;;"Mo-Fr 07:00-13:00,16:00-19:00; Sa 07:00-13:00,15:30-18:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/4473002346
 node:1311769417;Le Lys d'Or;;;;47.8894173;1.9047529;+332 38 66 11 94;"Tu-Fr 06:30-13:30,15:00-19:00; Sa 07:00-13:00,15:30-18:30; Su 07:00-12:30";https://www.lelysdor-orleans.fr/;https://www.openstreetmap.org/node/1311769417
 node:1282084761;Le Lys d'Or;;;;48.8866822;2.2603764;;;;https://www.openstreetmap.org/node/1282084761
-node:9689996699;Le M;;;;44.7038042;-1.0399451;;;;https://www.openstreetmap.org/node/9689996699
+node:9689996699;Le M;42 bis, Avenue de la Libération;;;44.7038042;-1.0399451;;;;https://www.openstreetmap.org/node/9689996699
 node:2501847969;Le Macaron Massiacois;;;;45.2518558;3.1974942;;"Mo,Tu,Th-Sa 06:30-19:00; We off; Su 06:30-13:00,16:00-19:00";;https://www.openstreetmap.org/node/2501847969
 way:39340432;Le Maitre Jean;;;;47.90083504166666;-3.4414388500000004;;;;https://www.openstreetmap.org/way/39340432
 node:8622237912;Le Malo;43, Rue Hoche;;;43.5530805;7.0224096;;;;https://www.openstreetmap.org/node/8622237912
@@ -17841,7 +17848,6 @@ node:10269339197;Lou Gabissou;;;;45.5106916;1.201591;;Mo-Fr 07:30-13:00;;https:/
 way:65308912;Lou PAINAIGA;;;;44.19170491666667;0.6291896166666667;;;;https://www.openstreetmap.org/way/65308912
 node:1035271633;Lou Pan;217, Avenue Pasteur;;;44.8781526;-0.6809668;;;;https://www.openstreetmap.org/node/1035271633
 node:653716031;Lou Pan;30, Cours Gambetta;;;43.966369;3.8557729;;;;https://www.openstreetmap.org/node/653716031
-node:4804409449;Lou Pan d'Aqui;;;;43.0987196;3.1092882;;;https://www.facebook.com/p/lou-pan-d-aqui-100090265833766/;https://www.openstreetmap.org/node/4804409449
 node:10834103827;Lou Pan dici;;;;44.0292966;5.4922515;;"Mo-Sa 07:00-14:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/10834103827
 node:1023802366;Lou Spinaï;;;;43.3437349;5.4168823;;;;https://www.openstreetmap.org/node/1023802366
 node:5418779987;Lou pestrin du Mösi;;;;44.404736;4.1314429;;Mo, We-Su 06:30-12:30, 16:00-19:30;;https://www.openstreetmap.org/node/5418779987
@@ -18862,7 +18868,7 @@ node:13169159297;Maison Radufe;;;;48.908484;-0.2070049;+33 2 31 40 04 34;Mo-Sa 0
 node:11582567209;Maison Rainteau;1, Rue des Tulipes;;;47.9117084;0.3364503;+33 2 43 84 55 02;"Tu-Sa 07:00-13:00,15:30-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/node/11582567209
 node:3722767138;Maison Raison;;;;43.5304009;1.5348042;+33 5 62 24 40 65;"Tu-Fr 06:30-20:00; Sa 06:30-13:00,15:00-19:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/3722767138
 node:10737169567;Maison Ratel;;;;48.9714894;-0.2428062;+33 2 31 40 01 73;;;https://www.openstreetmap.org/node/10737169567
-node:1834715299;Maison Rault;;;;48.645886;2.0762176;;;;https://www.openstreetmap.org/node/1834715299
+node:1834715299;Maison Rault-Cerqueira;;;;48.645886;2.0762176;;;;https://www.openstreetmap.org/node/1834715299
 node:13856940399;Maison Ravel;;;;45.4656837;4.4117592;+33 4 77 79 33 39;Mo-Sa 06:00-19:30;https://www.auxdelicesdufournil.com/;https://www.openstreetmap.org/node/13856940399
 node:14087633806;Maison Ravend;;;;49.4203802;0.2322808;+33 2 31 89 28 66;;;https://www.openstreetmap.org/node/14087633806
 node:13528806321;Maison Raynier;7, Avenue de la montagne noire;;;43.2687157;2.3568529;;"Tu-Sa 06:00-13:00, 15:00-20:00; Su 06:00-13:30";;https://www.openstreetmap.org/node/13528806321
@@ -19025,6 +19031,7 @@ node:1286544994;Maison Wunschel;;;;48.6472872;7.7521051;;;;https://www.openstree
 node:12126222085;Maison Y&M;;;;48.7875279;2.3680617;;Su-Fr 05:30-21:30;;https://www.openstreetmap.org/node/12126222085
 node:9318944617;Maison Yasin;;;;48.7738204;2.4862558;;;;https://www.openstreetmap.org/node/9318944617
 node:12763368095;Maison Yomi (fermé définitivement);1, Rue Olivier Guichard;;;47.2781307;-2.4689358;;"closed ""fermé définitivement / permanently closed""";;https://www.openstreetmap.org/node/12763368095
+node:3591744693;Maison ZK;;;;45.6114452;5.1574961;;;;https://www.openstreetmap.org/node/3591744693
 node:7415178861;Maison Zemour;;;;43.2866687;5.3855418;;;;https://www.openstreetmap.org/node/7415178861
 node:13055170155;Maison Ziada;;;;48.9185244;2.2810299;+33 1 40 86 09 13;"Mo-Fr,Su 07:00-21:00; Sa off";https://boulangerie-ziada.metro.bar;https://www.openstreetmap.org/node/13055170155
 node:11290592990;Maison blondé;;;;49.2978296;0.8736707;;;;https://www.openstreetmap.org/node/11290592990
@@ -19057,7 +19064,7 @@ node:4347005423;Maison du Bon Blé;;;;48.9144545;2.2830855;+33 1 71 11 84 66;"Mo
 node:2985618257;Maison du Pain;;;;49.5036365;0.2339241;;;;https://www.openstreetmap.org/node/2985618257
 node:4125591192;Maison du Pain;;;;48.8488642;2.3249934;;Mo-Fr 06:00-20:30, Sa 07:00-20:00, Su 07:30-20:00;;https://www.openstreetmap.org/node/4125591192
 node:1317169003;Maison du Pain;3;;;43.5816441;1.414202;;;;https://www.openstreetmap.org/node/1317169003
-node:6461378119;Maison du Pain;10, Rue Alexandre Jenvret;;;47.5653685;-1.6259886;+33 9 73 12 86 32;Mon, Tue,Thu,Fri,Sat 06:30-19:30 - Sun 07:00-18:00;;https://www.openstreetmap.org/node/6461378119
+node:6461378119;Maison du Pain;10, Rue Alexandre Jenvret;;;47.5653685;-1.6259886;+33 9 73 12 86 32;Mo, Tu,Th,Fr,Sa 06:30-19:30, Su 07:00-18:00;;https://www.openstreetmap.org/node/6461378119
 node:12806321121;Maison du Pain;152, Rue du Maréchal de Lattre de Tassigny;;;49.890738;2.2909958;+33 7 45 21 44 48;Mo-Su 07:00-22:00;;https://www.openstreetmap.org/node/12806321121
 node:7174654898;Maison du Talmelier;;;;45.0754091;4.8299664;;;;https://www.openstreetmap.org/node/7174654898
 node:12830079096;Maison du Talmier;;;;44.1211773;5.0287404;;"Mo-Tu,Th-Sa 06:30-13:30, 15:00-19:00; Su 06:30-13:00; We off";;https://www.openstreetmap.org/node/12830079096
@@ -19299,7 +19306,7 @@ node:10118331474;Marie Blachère;;;;48.8027079;3.0956541;+33 1 64 75 16 38;"Mo-S
 node:10834281520;Marie Blachère;;;;48.6684051;2.2783621;+33 1 69 62 22 17;Mo-Sa 07:00-20:00;https://boulangeries.marieblachere.com/fr/france-FR/5499/marie-blachere-la-ville-du-bois/details;https://www.openstreetmap.org/node/10834281520
 node:11543970655;Marie Blachère;;;;48.9868744;1.6714685;+33130336177;Mo-Sa 08:30-20:00;https://boulangeries.marieblachere.com/fr/france-FR/5451/marie-blachere-buchelay/details;https://www.openstreetmap.org/node/11543970655
 node:12065041101;Marie Blachère;;;;48.6307784;2.4954848;+33 1 64 93 47 41;Mo-Sa 07:30-20:00;https://boulangeries.marieblachere.com/fr/france-FR/7250/marie-blachere-saint-germain-les-corbeil/details;https://www.openstreetmap.org/node/12065041101
-node:12430753995;Marie Blachère;;;;48.775564;2.2253293;+33 1 73 95 01 65;Mo-Sa 07:00-20:00;https://boulangeries.marieblachere.com/fr/france-FR/7253/marie-blachere-velizy-villacoublay/details;https://www.openstreetmap.org/node/12430753995
+node:12430753995;Marie Blachère;;;;48.7756021;2.2251346;+33 1 73 95 01 65;"Mo-Sa 07:00-20:00; Su 08:00-12:30";https://boulangeries.marieblachere.com/fr/france-FR/7253/marie-blachere-velizy-villacoublay/details;https://www.openstreetmap.org/node/12430753995
 node:12617846092;Marie Blachère;;;;48.9549904;2.1890227;+33 1 30 10 74 78;Mo-Sa 07:00-20:00;https://boulangeries.marieblachere.com/fr/france-FR/7217/marie-blachere-cormeilles-en-parisis/details;https://www.openstreetmap.org/node/12617846092
 node:13098884220;Marie Blachère;;;;48.5691681;2.2302571;+33 1 64 92 09 74;Mo-Sa 07:30-20:00;https://boulangeries.marieblachere.com/fr/france-FR/7218/marie-blachere-avrainville/details;https://www.openstreetmap.org/node/13098884220
 node:13142725049;Marie Blachère;;;;48.8935635;2.429338;;;;https://www.openstreetmap.org/node/13142725049
@@ -20177,7 +20184,7 @@ node:13119508126;PAUL;;;;45.2758529;4.8291156;;;;https://www.openstreetmap.org/n
 node:2510124480;PIMY;;;;45.3955515;2.5615355;;"Mo 07:00-12:30; Tu, Th-Sa 07:00-12:30, 15:30-18:30; Su 07:00-12:30, 15:00-18:30";;https://www.openstreetmap.org/node/2510124480
 node:7373494162;PP BIO;;;;46.5828591;0.3442394;;Mo-Sa 07:00-19:30;;https://www.openstreetmap.org/node/7373494162
 node:7412126228;PP Bio;12, Rue de Chaumont;;;46.5569927;0.3044841;;Mo-Sa 06:30-20:00;;https://www.openstreetmap.org/node/7412126228
-node:7356779399;Pablo Royer;3, Place des Anciens Combattants;;;47.7836833;-1.4478833;+33 2 28 04 48 95;;;https://www.openstreetmap.org/node/7356779399
+node:7356779399;Pablo Royer;3, Place des Anciens Combattants;;;47.7836666;-1.447833;+33 2 28 04 48 95;;;https://www.openstreetmap.org/node/7356779399
 node:2901760872;Pabois;;;;48.8265852;2.3272339;;"We-Sa 07:00-20:00; Su 07:00-18:00";;https://www.openstreetmap.org/node/2901760872
 node:1242371148;Pacard;;;;45.7678187;4.8893821;;;;https://www.openstreetmap.org/node/1242371148
 node:5857231585;Paga;;;;44.0241069;1.3418312;;"Mo-Fr 06:00-19:30; Sa 07:00-19:00; Su 07:00-18:00";;https://www.openstreetmap.org/node/5857231585
@@ -20455,6 +20462,7 @@ way:691790799;Patapain;;;;45.1428648;0.69756052;;;;https://www.openstreetmap.org
 node:1869996386;Patapain;;;;46.3260213;2.6086697;;Mo-Su,PH 07:00-20:00;;https://www.openstreetmap.org/node/1869996386
 node:7427961230;Patapain;;;;45.8899265;3.0754288;+33415790079;Mo-Su 06:30-20:00;;https://www.openstreetmap.org/node/7427961230
 way:77794621;Patapain;;;;46.32818629166667;2.582970533333333;;;;https://www.openstreetmap.org/way/77794621
+node:14503219435;Patapain;;;;46.9696267;4.2718899;;Mo-Su 07:00-20:00;;https://www.openstreetmap.org/node/14503219435
 node:7345873394;Patapain;;;;47.901693;1.9251124;;Mo-Su 07:00-20:00;https://www.patapain.com/choisir-mon-restaurant;https://www.openstreetmap.org/node/7345873394
 node:12174423066;Patapain;;;;46.7353385;2.4894902;;;;https://www.openstreetmap.org/node/12174423066
 way:485950842;Patapain;;;;47.27814897647059;1.3794069529411763;;Mo-Su 06:00-22:00;https://patapain.com/;https://www.openstreetmap.org/way/485950842
@@ -20486,7 +20494,6 @@ node:3463110887;Patisserie Sahy;;;;44.7715997;4.8419043;;;;https://www.openstree
 node:3721142126;Patisserie Sorba;;;;41.3870274;9.1571734;;;;https://www.openstreetmap.org/node/3721142126
 node:9952501670;Patisserie Sorba;;;;41.3880311;9.1613951;;;;https://www.openstreetmap.org/node/9952501670
 node:8844600562;Patisserie Villechalane;34, Grande Rue;;;46.1701985;1.8677169;;;;https://www.openstreetmap.org/node/8844600562
-node:2779867966;Patisserie artisanale J. Y. Delage;;;;45.8292723;1.2585637;;;;https://www.openstreetmap.org/node/2779867966
 node:2688704762;Patisserie aux Délices;Place des Martyrs de la Résistance;;;43.4764927;6.1822665;;;;https://www.openstreetmap.org/node/2688704762
 node:7388369439;Patisserie boulangerie Lafargue;;;;43.8814128;-1.1483815;+33 5 58 42 45 90;Tu-Sa 06:30-19:00;;https://www.openstreetmap.org/node/7388369439
 node:1561940365;Patisserie chocolaterie Berlioux;;;;45.7247208;5.2541677;;;;https://www.openstreetmap.org/node/1561940365
@@ -20670,7 +20677,7 @@ node:10855736331;Paul;;;;49.107136;6.1819546;+33 9 61 63 26 15;Mo-Sa 10:00-20:00
 way:221967962;Paul;;;;49.35770393076923;6.128842215384615;+33 3 82 34 65 40;Mo-Sa 08:30-20:00;https://www.paul.fr/stores/thionville_leclerc;https://www.openstreetmap.org/way/221967962
 way:247250784;Paul;;;;49.092910716666665;6.2438238875;+33 3 87 15 13 07;06:00-20:00;https://www.paul.fr/stores/metz_grange_aux_bois;https://www.openstreetmap.org/way/247250784
 way:1165363804;Paul;;;;48.68930156666667;6.174866488888889;+33 3 83 22 10 94;"Mo 06:30-19:30; Tu-Th 06:30-19:00; Fr-Su 06:30-20:00";https://paul.fr/stores/gare_de_nancy_arrivee;https://www.openstreetmap.org/way/1165363804
-way:1165363810;Paul;;;;48.68976077142857;6.174624542857143;;"Mo-Fr 05:30-20:30; Sa 06:30-19:30; Su 07:30-20:30";https://www.paul.fr/fr/boutique/282-paul-gare-de-nancy;https://www.openstreetmap.org/way/1165363810
+way:1165363810;Paul;;;;48.6897708;6.1746255833333334;;"Mo-Fr 05:30-20:30; Sa 06:30-19:30; Su 07:30-20:30";https://www.paul.fr/fr/boutique/282-paul-gare-de-nancy;https://www.openstreetmap.org/way/1165363810
 way:470245393;Paul;;;;43.630562780000005;1.37302724;;;;https://www.openstreetmap.org/way/470245393
 way:875499648;Paul;;;;43.610854014285714;1.4537137999999998;+33 5 62 80 69 57;"Mo-Th, Sa 06:00-20:00; Fr, Su 06:30-21:00";https://www.paul.fr/stores/gare_toulouse_depart;https://www.openstreetmap.org/way/875499648
 node:2318113630;Paul;118, Boulevard du Général de Gaulle;;;50.6811728;3.16715;+33 3 20 26 39 07;"Mo-Sa 07:00-19:00; Su 07:00-13:00";https://www.paul.fr/stores/roubaix;https://www.openstreetmap.org/node/2318113630
@@ -21187,6 +21194,7 @@ node:3725284677;Ronde des Pains;;;;44.9467477;0.8092842;;;;https://www.openstree
 node:3878134256;Ronde des Pains;;;;44.1907616;0.6579154;;;;https://www.openstreetmap.org/node/3878134256
 node:4402578492;Ronde des Pains;;;;43.4234171;-1.6052896;+33 5 59 23 67 22;;;https://www.openstreetmap.org/node/4402578492
 node:10693762676;Ronde des Pains;;;;43.333764;-0.5824657;;;;https://www.openstreetmap.org/node/10693762676
+node:11406254562;Ronde des Pains;;;;43.3836613;-1.6646067;+33 5 59 26 98 54;Mo-Su 07:00-19:00;;https://www.openstreetmap.org/node/11406254562
 way:268848543;Ronde des Pains;;;;44.06156778571428;-1.2259719714285713;+33 9 60 42 57 53;"Mo 17:30-17:45; Tu-Sa 07:00-13:00,16:00-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/way/268848543
 way:521295024;Ronde des Pains;;;;43.34852608;-1.7722723000000002;;"Tu-Sa 07:00-13:15; Su 07:00-13:00; Mo off";;https://www.openstreetmap.org/way/521295024
 node:7215650941;Ronde des Pains;Route de Retournac;;;45.1437343;4.1151911;;We-Mo 07:00-20:00;;https://www.openstreetmap.org/node/7215650941
@@ -21276,7 +21284,6 @@ node:1640861482;Rêve de Pains;39;;;48.7922411;2.3329169;+33 1 45 46 88 20;"Sep-
 node:7559573146;Rêves de Gosses;3, Place du Commerce;;;46.6291076;-1.5085849;;;;https://www.openstreetmap.org/node/7559573146
 node:692401207;Röhken;;;;48.888864;2.1949307;+33 1 46 69 09 05;"Tu-Sa 07:30-20:30; Su 07:30-18:30";;https://www.openstreetmap.org/node/692401207
 node:2573145410;S & J Barritaud;38;;;46.7196472;-1.9469051;;;;https://www.openstreetmap.org/node/2573145410
-node:311363332;S&J Hervot;;;;48.1082632;-1.6105462;;Mo-Fr 07:00-17:00;;https://www.openstreetmap.org/node/311363332
 node:14053589745;S'Landbrot;;;;47.9837971;7.2864897;;;;https://www.openstreetmap.org/node/14053589745
 node:9240108885;S'landbrot;;;;48.0110525;7.3848083;+33 3 89226389;"Mo, We-Fr 05:00-13:00, 16:00-19:00; Sa 05:00-12:30, 16:30-18:30; Su 07:00-12:00";https://www.boulangerie-slandbrot.fr/;https://www.openstreetmap.org/node/9240108885
 node:9016496320;S. Hodierne;;;;49.75708;0.3782186;;;;https://www.openstreetmap.org/node/9016496320
@@ -21497,7 +21504,7 @@ node:5101446923;Sophie Lebreuilly;243, Boulevard de Sainte-Cécile;;;50.5751698;
 node:6208703324;Sophie Lebreuilly;1, Boulevard Billiet;;;50.5130078;1.637305;+33 3 21 84 51 03;Mo-Su 06:30-20:00;https://commandes.sophie-lebreuilly.com/fr-fr/sophielebreuilly/info/time;https://www.openstreetmap.org/node/6208703324
 node:6333063292;Sophie Lebreuilly;Boulevard Faidherbe;;;50.6926067;2.8687854;+33 9 67 25 67 93;Mo-Su 06:30-20:00;https://www.adelyashop.com/Adelyaview/sophielebreuilly/store/Boulangerie-Sophie.html?sl_cg=G43342135;https://www.openstreetmap.org/node/6333063292
 node:7188482679;Sophie Lebreuilly;58, Avenue Antoine de Saint-Exupéry;;;50.9459798;1.8917261;+33 3 21 17 43 64;Mo-Su 06:30-20:00;https://commandes.sophie-lebreuilly.com/fr-fr/sophielebreuilly-calais/info/time;https://www.openstreetmap.org/node/7188482679
-node:8266294549;Sophie Lebreuilly;Avenue Paul Michonneau;;;50.295867;2.7837347;+33 3 21 51 96 74;Mo-Su 06:30-20:00;https://commandes.sophie-lebreuilly.com/fr-fr/sophielebreuilly-arras/info/time;https://www.openstreetmap.org/node/8266294549
+node:8266294549;Sophie Lebreuilly;;;;50.295867;2.7837347;+33 3 21 51 96 74;Mo-Su 06:30-20:00;https://commandes.sophie-lebreuilly.com/fr-fr/sophielebreuilly-arras/info/time;https://www.openstreetmap.org/node/8266294549
 node:8325443045;Sophie Lebreuilly;Rue de Bergnieulles;;;50.9433011;1.8065814;+33 3 21 34 17 25;Mo-Su 06:30-19:30;https://commandes.sophie-lebreuilly.com/fr-fr/sophielebreuilly-coquelles/info/time;https://www.openstreetmap.org/node/8325443045
 node:8325522656;Sophie Lebreuilly;;;;50.71641;2.5519734;+33 3 28 47 11 68;Mo-Su 06:30-20:00;https://www.adelyashop.com/Adelyaview/sophielebreuilly/store/Boulangerie-Sophie.html?sl_cg=G3452398247;https://www.openstreetmap.org/node/8325522656
 node:8930932619;Sophie Lebreuilly;Rue Félix Dehau;;;50.5736235;3.2001362;+33 3 20 05 97 34;Mo-Su 06:30-20:00;https://www.adelyashop.com/Adelyaview/sophielebreuilly/store/Boulangerie-Sophie.html?sl_cg=G96477242;https://www.openstreetmap.org/node/8930932619
@@ -21901,7 +21908,7 @@ way:77508999;Vitorino José;;;;47.38501989;6.77141651;;;;https://www.openstreetm
 node:2054762625;Vitriot;;;;48.7816596;2.3943867;;;;https://www.openstreetmap.org/node/2054762625
 node:6652975339;Viva la vie;;;;45.160641;2.7070764;;Mo-Su 07:30-12:30;;https://www.openstreetmap.org/node/6652975339
 node:2115379268;Vival;;;;46.1833406;3.6586484;;"Tu-Sa 07:00-12:30,15:00-19:00; Su 07:00-12:00; Mo off";;https://www.openstreetmap.org/node/2115379268
-node:12786451563;Vivant;34, Rue Servan;;;48.8614226;2.3828052;;"Tu 16:00-19:30; We-Fr 12:00-19:30; Sa 10:00-19:30";;https://www.openstreetmap.org/node/12786451563
+node:12786451563;Vivant;34, Rue Servan;;;48.8614357;2.3828205;;"Tu 16:00-19:30; We-Fr 12:00-19:30; Sa 10:00-13:30";https://boulangerievivant.fr/commande.html;https://www.openstreetmap.org/node/12786451563
 node:3104257752;Vogade;;;;43.1444481;6.3380069;;;;https://www.openstreetmap.org/node/3104257752
 node:13809086448;Vogade;;;;43.6566104;7.151293;;;;https://www.openstreetmap.org/node/13809086448
 node:6547560738;Vogel Boulangerie Patisserie;;;;48.1936047;7.3228392;;;;https://www.openstreetmap.org/node/6547560738
@@ -22049,7 +22056,6 @@ node:13202896101;la Mie France;;;;44.7422579;0.0788345;;;;https://www.openstreet
 node:3024043943;la belle d'ici;;;;46.4940635;3.020773;;Mo 06:30-13:00, Tu,Th 06:30-13:00, Tu,Th 15:30-17:30, We 06:30-12:15, Fr 06:30-13:00, Fr 15:30-18:30, Sa,Su 07:30-12:30;;https://www.openstreetmap.org/node/3024043943
 node:1868661199;la mie Câline;;;;44.0008503;4.8789758;;;;https://www.openstreetmap.org/node/1868661199
 node:13834780101;la mie câline;;;;45.6065526;4.0643912;+33 4 77 58 66 68;"Mo-Sa 06:30-19:45; Su 07:00-19:00";https://www.lamiecaline.com/boutiques/montbrison/;https://www.openstreetmap.org/node/13834780101
-node:13274091311;la passion du pain;;;;48.5217646;2.0196735;;;;https://www.openstreetmap.org/node/13274091311
 way:81196859;le Pain Culminant;;;;47.0967517625;5.48608864375;;;https://producteurs.souke.fr/lepainculminant;https://www.openstreetmap.org/way/81196859
 node:14135819083;le fournil de Breusch;;;;48.5795252;7.6054992;;;https://lefournildebreusch.eatbu.com/?lang=fr;https://www.openstreetmap.org/node/14135819083
 node:9877434441;le fournil des sablons;;;;43.2800073;3.3641971;;Mo-Su 06:30-20:00;;https://www.openstreetmap.org/node/9877434441
@@ -23149,7 +23155,7 @@ node:9002212886;Boulanger-pâtissierChabrier & Deau;Place de la Mairie, 15220, R
 node:2627812640;Aux Cornets de Murat;2, Avenue des 12 et 24 Juin 1944, 15300;15300;;45.1109559;2.869483;+33471200448;;;https://www.openstreetmap.org/node/2627812640
 node:3030890224;Boulangerie sans nom;6, Rue du Centre, 15400, Trizac;15400;Trizac;45.2526141;2.5381909;;;;https://www.openstreetmap.org/node/3030890224
 way:361941121;Boulangerie Patisserie;Rue du Pavé, 15600, Boisset;15600;Boisset;44.78229317272727;2.253690727272727;;;;https://www.openstreetmap.org/way/361941121
-node:2420548315;Boulangerie pâtisserie Devars;Avenue Adrien Ruelle, 15800, Saint-Jacques-des-Blats;15800;Saint-Jacques-des-Blats;45.0512176;2.7105864;+33 04 71 47 00 57;Th-Tu;;https://www.openstreetmap.org/node/2420548315
+node:2420548315;Boulangerie pâtisserie Devars;Avenue Adrien Ruelle, 15800, Saint-Jacques-des-Blats;15800;Saint-Jacques-des-Blats;45.0512176;2.7105864;+33 4 71 47 00 57;Th-Tu;;https://www.openstreetmap.org/node/2420548315
 way:35727925;Blénews;5, Rue de Pisany, 16000;16000;;45.65873261666667;0.17076086666666668;+33 5 45 92 58 63;Tu-Su 06:00-20:00;;https://www.openstreetmap.org/way/35727925
 node:7389665231;Les Maîtres du Pain;95, 16000;16000;;45.6432052;0.1569366;;Mo-Su 06:00-20:00;;https://www.openstreetmap.org/node/7389665231
 node:7414308688;Boulangerie Laitang;446, Avenue de Navarre, 16000, Angoulême;16000;Angoulême;45.6316963;0.1541005;+33 5 45 62 53 91;"Mo-Sa 06:30-19:30; Th off; Su 06:30-14:00";;https://www.openstreetmap.org/node/7414308688
@@ -23703,7 +23709,7 @@ node:3264163957;Le Sésame de l'Iton;123, Place Laffitte, 27160;27160;;48.836675
 node:7577276918;Les délices d'Auguste;4, Rue Jules Ferry, 27170, Beaumont-le-Roger;27170;Beaumont-le-Roger;49.0787182;0.7757865;;Tu-Fr 06:30-13:30, Tu-Sa 15:00-19:30, Sa 07:00-13:30, Su 07:00-13:00;;https://www.openstreetmap.org/node/7577276918
 node:5557130647;Au Péché Véniel;46, Rue Carnot, 27200, Vernon;27200;Vernon;49.0935694;1.4857721;+33 2 32 51 16 55;Tu-Su 06:30-20:30;https://au-peche-veniel.business.site/;https://www.openstreetmap.org/node/5557130647
 node:1881510059;Boulangerie - Pâtisserie Rose;74, Rue d'Albuféra, 27200, Vernon;27200;Vernon;49.0924668;1.4827628;;"Tu-Sa 06:30-19:30; Su 07:00-13:30";https://boulangerierose.business.site/;https://www.openstreetmap.org/node/1881510059
-node:4968302767;Maison Larcier;8, Rue Albert Sorel, 27210, Beuzeville;27210;Beuzeville;49.3458809;0.3405267;+33 2 32 57 71 82;"Apr-Oct Mo,Th,Fr 07:00-13:00,14:30-20:00; Apr-Oct Tu 07:00-20:00; Apr-Oct Sa 07:00-13:30,15:00-20:00; Apr-Oct Su 07:00-13:30; Nov-Mar Mo,Tu,Th,Fr 07:00-13:00,14:30-19:30; Nov-Mar Tu 07:00-19:30; Nov 0";;https://www.openstreetmap.org/node/4968302767
+node:4968302767;Maison Larcier;8, Rue Albert Sorel, 27210, Beuzeville;27210;Beuzeville;49.3458809;0.3405267;+33 2 32 57 71 82;"Apr-Oct Mo,Th,Fr 07:00-13:00,14:30-20:00, Tu 07:00-20:00, Sa 07:00-13:30,15:00-20:00, Su 07:00-13:30; Nov-Mar Mo,Tu,Th,Fr 07:00-13:00,14:30-19:30, Tu 07:00-19:30";;https://www.openstreetmap.org/node/4968302767
 node:10693748436;L’Eure du pain;34, Grande Rue, 27220, Bois-le-Roi;27220;Bois-le-Roi;48.8663027;1.3457235;+33232373626;"Mo,Th-Sa 07:00-13:00,15:00-19:30; Su,Tu 07:00-13:00; We off";;https://www.openstreetmap.org/node/10693748436
 way:676411503;Ferme Saint-Mamert;32, Rue des Glycines, 27240, Buis sur Damville;27240;Buis sur Damville;48.87193246;1.1593773;+33 2 32 35 94 05;Fr 10:00-16:00;;https://www.openstreetmap.org/way/676411503
 way:815960344;La Petite Boulange;37, Rue des Marchardières, 27260, Saint-Sylvestre-de-Cormeilles;27260;Saint-Sylvestre-de-Cormeilles;49.240592379999995;0.39750168;;;;https://www.openstreetmap.org/way/815960344
@@ -24320,6 +24326,7 @@ node:3870852697;Le Fournil de Lège;2, 33950, Lège-Cap-Ferret;33950;Lège-Cap-F
 node:6780925244;La Mie Câline;24, Rue Paul Rimbaud, 34000;34000;;43.6201221;3.8498712;+33 4 67 63 19 09;"Mo-Fr 06:30-20:00; Sa 07:00-19:30; Su 07:30-19:30";https://www.lamiecaline.com/boutiques/montpellier-rimbaud/;https://www.openstreetmap.org/node/6780925244
 node:1702787540;Élémentaire;578, Avenue Raymond Dugrand, 34000;34000;;43.6005475;3.9012657;+33 4 67 85 29 42;Mo-Su 07:00-19:00;https://patisserie-elementaire.com/;https://www.openstreetmap.org/node/1702787540
 node:3393056215;Arbre à Pain;8, Rue Chaptal, 34000, Montpellier;34000;Montpellier;43.6062539;3.8719053;;;;https://www.openstreetmap.org/node/3393056215
+node:14505879902;BMust;10, Rue François Coulet, 34000, Montpellier;34000;Montpellier;43.6041029;3.8779648;+33448798493;"Mo-Sa 07:00-20:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/14505879902
 node:6547225876;Boulangerie Daveloza;6, rue du Grand Saint Jean, 34000, Montpellier;34000;Montpellier;43.6051221;3.8755111;+334 99 06 02 93;"Tu-Fr 09:30-13:30,16:00-19:30; Sa 09:30-19:30";;https://www.openstreetmap.org/node/6547225876
 way:474365233;Brioche Dorée;34000, Montpellier;34000;Montpellier;43.604436071428566;3.9224612999999997;+33 4 67 65 00 63;Mo-Sa 08:30-20:00;https://www.briochedoree.fr/;https://www.openstreetmap.org/way/474365233
 node:10688492527;Croqu'Pain;Rue Jacquard, 34000, Montpellier;34000;Montpellier;43.6178529;3.9127477;+33 9 62 57 52 88;Mo-Fr 07:00-14:30;;https://www.openstreetmap.org/node/10688492527
@@ -25044,7 +25051,7 @@ node:9776620123;La Maison d'Albert;270, Rue du Bourg, 40320, Miramont-Sensacq;40
 node:5236518422;Boulangerie Azzopardi;7, Rue Panecau, 40330, Amou;40330;Amou;43.5925513;-0.7459233;+33 5 58 89 21 00;"Mo 08:00-13:00; Tu-Sa 07:00-13:00,16:00-19:00; Su 07:00-13:00";;https://www.openstreetmap.org/node/5236518422
 node:13372119198;Au Fournil des Filles;2, Rue Gambetta, 40350, Pouillon;40350;Pouillon;43.6047778;-0.9965177;+33 5 58 42 33 35;"Mo,Tu,Fr,Sa 07:00-13:00,16:00-19:00; We 07:00-13:00; Su 07:30-13:00";;https://www.openstreetmap.org/node/13372119198
 node:8227684088;Maison Defesche;435, Boulevard des Sports, 40350, pouillon;40350;pouillon;43.6096368;-0.9927647;+33 5 58 98 39 87;"Tu-Fr 06:30-13:00,16:30-19:30; Sa,Su 06:30-13:00";;https://www.openstreetmap.org/node/8227684088
-node:4937163732;Boulangerie Michel et Corinne;Place Andriou, 40390, Saint-André-de-Seignanx;40390;Saint-André-de-Seignanx;43.5578119;-1.3526751;+33 5 58 72 01 34;"Tu-Fr 07:00-13:00,16:00-19:30; Sa,Su 07:00-12:30";;https://www.openstreetmap.org/node/4937163732
+node:4937163732;Boulangerie Michel et Corinne;Place Andriou, 40390, Saint-André-de-Seignanx;40390;Saint-André-de-Seignanx;43.5578119;-1.3526751;+33 5 58 72 01 34;"Sa,Su 07:00-12:30; Mo,Tu,Th,Fr,PH 07:00-12:30; We off";;https://www.openstreetmap.org/node/4937163732
 node:7931401865;Maison Minvielle;26, Place de l'Église, 40390, Saint-Martin-de-Hinx;40390;Saint-Martin-de-Hinx;43.5817118;-1.2663929;+33 5 59 48 72 50;"Tu-Fr 07:00-13:00,16:00-19:00; Sa-Su 07:00-13:00";https://maisonminvielle.fr/;https://www.openstreetmap.org/node/7931401865
 node:6443037763;Boulangerie Firmin;2231, Avenue du Quartier-Neuf, 40390, Saint-Martin-de-Seignanx;40390;Saint-Martin-de-Seignanx;43.5295277;-1.3888805;+33 5 59 08 39 27;Mo-Su 06:00-20:00;;https://www.openstreetmap.org/node/6443037763
 node:13042785508;Les Chemins du Pain;Rue de Souspesse, 40390, Saint-Martin-de-Seignanx;40390;Saint-Martin-de-Seignanx;43.5521047;-1.4132581;+33 6 87 12 60 38;"Tu-Sa 10:30-12:30; Th off";https://www.lescheminsdupain.com/;https://www.openstreetmap.org/node/13042785508
@@ -25342,7 +25349,6 @@ node:4750862439;Le grenier à pain;13, Rue Denis Papin, 44980, Sainte-Luce-sur-L
 node:11989197671;Boulangerie Ange;2, Rue Gustave Eiffel, 45000, Orléans;45000;Orléans;47.9234814;1.9408358;+33 2 19 00 10 29;Mo-Sa 06:30-19:30;https://www.boulangerie-ange.fr/stores/boulangerie-ange-orleans/;https://www.openstreetmap.org/node/11989197671
 node:3466390179;Boulangerie Bossard;117, Rue de la Barrière Saint-Marc, 45000, Orléans;45000;Orléans;47.9258279;1.9285362;;Tu-Su 06:00-14:00,15:00-19:00;;https://www.openstreetmap.org/node/3466390179
 node:3466390294;Boulangerie Bouissou;23, 45000, Orléans;45000;Orléans;47.904306;1.921071;;;https://www.myboulange.fr/45/orleans/bouissou-frederic-57997;https://www.openstreetmap.org/node/3466390294
-node:7466143197;Boulangerie Katy et Frederic;56, Rue Émile Zola, 45000, Orléans;45000;Orléans;47.9108672;1.9084335;+33 2 38 53 02 60;Mo-Sa 06:30-19:15;https://boulangeriekatyetfrederic.fr;https://www.openstreetmap.org/node/7466143197
 node:4710069495;L'épi d'or;59, 45000, Orléans;45000;Orléans;47.9220407;1.8916944;;"Tu-Sa 06:45-13:00,15:30-19:30; Su 07:00-13:00; PH,Tu-Sa 07:00-13:00";;https://www.openstreetmap.org/node/4710069495
 node:3466390178;Les Co-pains;121, Rue de la Barrière Saint-Marc, 45000, Orléans;45000;Orléans;47.9260125;1.9287778;+33 987585597;"Mo,Tu,Th-Sa 06:00-13:00,15:30-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/node/3466390178
 node:3056994708;Boulangerie-Patisserie;9, Rue des Pivoines, 45100, Orléans;45100;Orléans;47.886784;1.9103731;;Mo-Su 06:30-21:00;;https://www.openstreetmap.org/node/3056994708
@@ -25358,7 +25364,6 @@ node:3489713840;La Farandole des Pains;41, Rue Charles Beauhaire, 45140, Saint-J
 node:7363856567;Paul;Centre Commercial des Trois Fontaines, 45140, Saint-Jean-de-la-Ruelle;45140;Saint-Jean-de-la-Ruelle;47.9044599;1.861224;+33 2 38 72 07 08;Mo-Sa 08:15-20:15;https://www.paul.fr/stores/saint_jean_de_la_ruelle;https://www.openstreetmap.org/node/7363856567
 node:12495882187;Boulangerie Pâtisserie;3, Route d'Orléans, 45150, Darvoy;45150;Darvoy;47.8570885;2.0985852;;"Tu-Sa 06:30-12:00,16:00-19:30; Su 07:00-13:00; PH closed";;https://www.openstreetmap.org/node/12495882187
 node:1061903513;Les drôles de mitrons;3, Rue Porte Berry, 45150, Jargeau;45150;Jargeau;47.8653261;2.1215658;;;;https://www.openstreetmap.org/node/1061903513
-node:4596418342;Autour du Pain;88, Avenue du Loiret, 45160, Olivet;45160;Olivet;47.871124;1.9042225;+33 954503521;Mo-Sa 07:00-20:00;;https://www.openstreetmap.org/node/4596418342
 node:4596416423;Boulangerie Du Val Olivet;437, Avenue du Loiret, 45160, Olivet;45160;Olivet;47.8745838;1.9043231;+33 238564552;"Mo-We,Fr,Sa 06:45-19:45; Su 06:45-13:00";;https://www.openstreetmap.org/node/4596416423
 node:4424274820;Boulangerie de l'Église;761, Rue du Général de Gaulle, 45160, Olivet;45160;Olivet;47.8666554;1.8913945;;;;https://www.openstreetmap.org/node/4424274820
 node:5468010921;La Flûte du Palais;934, Rue de Bourges, 45160, Olivet;45160;Olivet;47.843564;1.9216023;+33 2 38 44 35 38;Mo-Su 06:30-20:00;http://www.laflutedupalais.fr/;https://www.openstreetmap.org/node/5468010921
@@ -25472,7 +25477,7 @@ node:2168676458;Célestine;20, Rue de la Picoterie, 49070, Beaucouzé;49070;Beau
 node:10044154383;Maison Bécam;Avenue Paul-Prosper Guilhem, 49070, Beaucouzé;49070;Beaucouzé;47.4665503;-0.6187022;;;;https://www.openstreetmap.org/node/10044154383
 node:9160265691;La Fournée de Pierre;15, Place des Plantagenêts, 49070, Saint-Jean-de-Linières;49070;Saint-Jean-de-Linières;47.4590954;-0.6590325;"+33 2 41 39 76 06; +33 2 41 19 40 93";Tu-Su 07:00-13:00,16:00-19:30;https://www.lafourneedepierre.fr/;https://www.openstreetmap.org/node/9160265691
 node:3446259298;Le Fournil de Pruniers;49080, Bouchemaine;49080;Bouchemaine;47.4457429;-0.6071633;+33 2 41 48 48 31;;;https://www.openstreetmap.org/node/3446259298
-node:2366006284;Miss Robin;16, Rue du port boulet, 49080, La Pointe;49080;La Pointe;47.4087496;-0.6183775;+33 2 41 77 12 99;"Tu-Fr 08:30-13:00; Sa,Su 08:30-13:00,15:00-18:00; Mo off";;https://www.openstreetmap.org/node/2366006284
+node:2366006284;Miss Robin;16, Rue de Port-Boulet, 49080, La Pointe;49080;La Pointe;47.4087496;-0.6183775;+33 2 41 77 12 99;"Tu-Fr 08:30-13:00; Sa,Su 08:30-13:00,15:00-18:00; Mo off";;https://www.openstreetmap.org/node/2366006284
 node:2426805199;Boulangerie 110;110, Avenue Pasteur, 49100;49100;;47.4754084;-0.5344453;;;;https://www.openstreetmap.org/node/2426805199
 node:7521898485;La Doréenne;42, Rue Bressigny, 49100;49100;;47.4672306;-0.5497472;+33 2 41 87 57 17;Mo-Sa 07:00-19:30;;https://www.openstreetmap.org/node/7521898485
 node:5186109105;La Pomme d'argent;18, Place de la Laiterie, 49100;49100;;47.4753818;-0.5623409;;"Mo-We,Fr 07:30-19:30; Sa 08:00-18:00; Su 08:00-14:00";;https://www.openstreetmap.org/node/5186109105
@@ -26386,7 +26391,6 @@ node:9346757989;Le Fournil du Vic Bilh;10, 64410, Garlin;64410;Garlin;43.5593874
 node:5005333725;Le Fournil du Balaing;Rue de l'École, 64450;64450;;43.4157389;-0.3414908;+33559810532;;;https://www.openstreetmap.org/node/5005333725
 node:8320868727;Les Délices du Poussin bleu;64480, ustaritz;64480;ustaritz;43.3936822;-1.4565814;+33 5 59 93 20 27;;;https://www.openstreetmap.org/node/8320868727
 node:7698681120;Aux frères gourmets;17, Rue François Tournaco, 64500, Ciboure;64500;Ciboure;43.3807375;-1.6643731;;Tu-Su 07:00-12:30,16:00-19:00;;https://www.openstreetmap.org/node/7698681120
-node:11406254562;Ronde des Pains;64500, Ciboure;64500;Ciboure;43.3836613;-1.6646067;+33 5 59 26 98 54;Mo-Su 07:00-19:00;;https://www.openstreetmap.org/node/11406254562
 node:4793697539;Enka;125, Avenue André Ithurralde, 64500, Saint Jean de Luz;64500;Saint Jean de Luz;43.3992812;-1.6416641;+33 5 59 24 73 40;Mo-Su 06:30-19:45;https://www.enka-boulanger.com/;https://www.openstreetmap.org/node/4793697539
 node:12036482951;Du pain et des idées;8, Boulevard Victor Hugo, 64500, Saint-Jean-de-Luz;64500;Saint-Jean-de-Luz;43.387101;-1.6622796;;;;https://www.openstreetmap.org/node/12036482951
 node:7646235600;Frappier;37, Rue Martin de Sopite, 64500, Saint-Jean-de-Luz;64500;Saint-Jean-de-Luz;43.3907622;-1.6589701;+33 5 59 51 10 83;Mo-Sa 07:30-13:00,15:00-19:30;;https://www.openstreetmap.org/node/7646235600
@@ -26441,7 +26445,7 @@ node:7389766100;Boulangerie Patisserie Dirasse;3, Place de la Victoire, 65400, A
 node:7389579637;Chez Vignau;10, Place de la République, 65400, Argelès-Gazost;65400;Argelès-Gazost;43.0051382;-0.101082;+33 5 62 97 08 81;;;https://www.openstreetmap.org/node/7389579637
 node:7389794389;La Boulange;1, Rue du Bourg Neuf, 65400, Argelès-Gazost;65400;Argelès-Gazost;43.0057231;-0.1009936;+33 9 52 79 08 47;"Mo-Sa 07:00-12:45,16:00-19:00; Th off; Su 07:00-12:45";;https://www.openstreetmap.org/node/7389794389
 node:7389763475;Maison Lagrue, Sophie et Sébastien;4, Place du Foirail, 65400, Argelès-Gazost;65400;Argelès-Gazost;43.0066441;-0.1006927;+33 5 62 97 02 12;Tu-Sa 07:00-13:30,15:15-19:00;;https://www.openstreetmap.org/node/7389763475
-node:1897958395;Boulangerie aux délices de sophie et sébastien;Route du Val d'Azun, 65400, Arras-en-Lavedan;65400;Arras-en-Lavedan;42.992187;-0.1275413;+33 5 62 92 63 87;;http://www.boulangerie-lagrue.com;https://www.openstreetmap.org/node/1897958395
+node:1897958395;Boulangerie pâtisserie Maison Lagrue Sophie & Sébastien;4, Place Saint-Martin, 65400, Arras-en-Lavedan;65400;Arras-en-Lavedan;42.992187;-0.1275413;05 62 97 02 12;Tu-Sa 07:15-12:30;;https://www.openstreetmap.org/node/1897958395
 node:9942737318;Histoire de Gateaux;2, Rue de l'Arbizon, 65440;65440;;42.8722393;0.3423747;+33 670901775;"Tu-Sa 09:00-12:00, 15:00-18:30; Su 09:00-12:00";;https://www.openstreetmap.org/node/9942737318
 node:13046699408;Chez Pascal et Fanny;75, Place de la Libération, 65700, Maubourguet;65700;Maubourguet;43.468746;0.0348672;;;;https://www.openstreetmap.org/node/13046699408
 node:4793839990;Pâtisserie des Allées;156, Allées Labarnés, 65700, Maubourguet;65700;Maubourguet;43.4668064;0.0346693;;;;https://www.openstreetmap.org/node/4793839990
@@ -26985,6 +26989,7 @@ node:1422045265;Maison Peycelon;6, Rue Paul Verlaine, 69100, Villeurbanne;69100;
 node:3453557934;Sensations Gourmandes;188, Avenue Roger Salengro, 69100, Villeurbanne;69100;Villeurbanne;45.7817516;4.887371;;"Tu-Sa 06:30-19:30; Su 06:30-18:00";;https://www.openstreetmap.org/node/3453557934
 node:13975540479;Tas Firin;8, allée des cèdres, 69100, Villeurbanne;69100;Villeurbanne;45.7564741;4.9105728;;;;https://www.openstreetmap.org/node/13975540479
 way:117740647;Boulangerie Gaborit;32, Grande Rue, 69110;69110;;45.73500557142857;4.803862428571429;;;;https://www.openstreetmap.org/way/117740647
+node:14505984001;Terrasson;37, Grande Rue, 69110;69110;;45.7341371;4.8039252;;;https://maisonterrasson.fr;https://www.openstreetmap.org/node/14505984001
 node:4607930571;Trois Mains;Avenue de Limburg, 69110, Sainte-Foy-lès-Lyon;69110;Sainte-Foy-lès-Lyon;45.7342243;4.7800639;;Mo-Su 05:30-20:30;;https://www.openstreetmap.org/node/4607930571
 node:13195454798;Artisan Boulanger;154, Avenue Gabriel Péri, 69120, Vaulx-en-Velin;69120;Vaulx-en-Velin;45.7722403;4.9112867;;"Mo-Fr 06:00-19:00; Su 06:00-15:00";;https://www.openstreetmap.org/node/13195454798
 node:4824462677;Pâtisserie de la Côte;65, Avenue Roger Salengro, 69120, Vaulx-en-Velin;69120;Vaulx-en-Velin;45.7577472;4.9289253;+33 4 78 80 65 68;06:00-19:00;;https://www.openstreetmap.org/node/4824462677
@@ -27189,7 +27194,9 @@ way:135017758;Boulangerie Henri IV;31, Rue Carnot, 72200, La Flèche;72200;La Fl
 node:5220379176;Boulangerie sans nom;1, Place de la Libération, 72200, Le Bailleul;72200;Le Bailleul;47.7683322;-0.1615398;;"Tu-Sa 07:30-13:30,15:00-19:30; Su 07:00-13:00";;https://www.openstreetmap.org/node/5220379176
 node:3392226460;Aux p'tits Délices;22, Rue du Passeur, 72210, Fillé sur Sarthe;72210;Fillé sur Sarthe;47.8978377;0.1264476;+33 2 43 87 14 04;"Mo,Th 07:30-13:00,16:00-19:00; Tu,Su 07:30-13:00; Fr,Sa 07:30-13:00,16:00-19:30";;https://www.openstreetmap.org/node/3392226460
 node:12731487043;Boulangerie Pâtisserie Prémartin;10, Place Isaac de la Roche, 72210, Roëzé-sur-Sarthe;72210;Roëzé-sur-Sarthe;47.893552;0.068607;;;;https://www.openstreetmap.org/node/12731487043
-node:4173364591;Boulangerie sans nom;6, Rue Saint-Mamert, 72220, Saint-Ouen-en-Belin;72220;Saint-Ouen-en-Belin;47.8333224;0.2097234;+33 9 78 80 51 74;;;https://www.openstreetmap.org/node/4173364591
+node:4173364591;Boulangerie Giraudeau Rocheteau;6, Rue Saint-Mamert, 72220, Saint-Ouen-en-Belin;72220;Saint-Ouen-en-Belin;47.8333224;0.2097234;+33 9 78 80 51 74;;;https://www.openstreetmap.org/node/4173364591
+node:12878724685;Pain Doré;1, Rue du 8 Mai, 72220, Teloché;72220;Teloché;47.8875989;0.2690255;;;;https://www.openstreetmap.org/node/12878724685
+node:1989299530;Boulangerie BEAUVAIS;2, Rue Sainte-Anne, 72220, Écommoy;72220;Écommoy;47.8289498;0.2741052;;;;https://www.openstreetmap.org/node/1989299530
 way:809079363;Boulangerie Feuillette;182, Boulevard Pierre Lefaucheux, 72230, Arnage;72230;Arnage;47.93453757142857;0.18666635714285715;+33 2 43 42 65 94;"Mo-Fr 06:30-20:00; Sa,Su 07:00-20:00";https://etablissements.groupe-feuillette.fr/etablissement/boulangerie-feuillette-arnage;https://www.openstreetmap.org/way/809079363
 node:4131349771;Au Gué Moulin;23, Place du Gué, 72230, Guécélard;72230;Guécélard;47.8778658;0.1292799;+33 2 43 87 16 43;"Mo-Fr 06:30-19:00; Sa 06:45-13:30";;https://www.openstreetmap.org/node/4131349771
 node:5077585881;Maison Gustave;44, Rue Nationale, 72230, Guécélard;72230;Guécélard;47.8769107;0.1282039;+33 2 43 87 11 02;"Mo-Sa 06:30-19:30; Su 06:30-18:30";;https://www.openstreetmap.org/node/5077585881
@@ -27667,7 +27674,7 @@ node:9442531317;Maison Perrotin;58, Boulevard Murat, 75016;75016;;48.8427538;2.2
 node:2265998709;Archibald;186, Avenue de Versailles, 75016, Paris;75016;Paris;48.8395554;2.2619755;+33 1 45 25 41 33;"Mo-Fr 11:00-20:00; Sa 10:00-19:00; Su 09:00-15:00";https://archibald.bio/;https://www.openstreetmap.org/node/2265998709
 node:6576467285;Aux Castelblangeois;56, Rue d'Auteuil, 75016, Paris;75016;Paris;48.8480562;2.262291;+33 1 42 88 05 79;Fr-Tu 07:00-20:00;;https://www.openstreetmap.org/node/6576467285
 node:8202080806;Basil;12, Rue François Millet, 75016, Paris;75016;Paris;48.8510855;2.2724657;+33 1 77 32 69 67;"Tu-Sa 07:00-19:00; Su 07:30-12:00";;https://www.openstreetmap.org/node/8202080806
-node:6448502651;Bopain;42, Rue de l'annonciation, 75016, Paris;75016;Paris;48.8586425;2.2754425;09 61 35 08 13;Mo-Sa 07:00-20:00 Sun : 08:00 - 14:00;https://www.instagram.com/bopain.paris;https://www.openstreetmap.org/node/6448502651
+node:6448502651;Bopain;42, Rue de l'annonciation, 75016, Paris;75016;Paris;48.8586425;2.2754425;09 61 35 08 13;Mo-Sa 07:00-20:00, Su 08:00-14:00;https://www.instagram.com/bopain.paris;https://www.openstreetmap.org/node/6448502651
 node:1225227306;Boulangerie Léonie;47, Rue Erlanger, 75016, Paris;75016;Paris;48.8451165;2.2604896;+33 1 46 51 54 33;"Mo-Sa 07:00-20:30; Su 08:00-19:30";https://www.leoniebakery.com/;https://www.openstreetmap.org/node/1225227306
 node:1029898253;Boulangerie Sainte-Périne;118, Avenue de Versailles, 75016, Paris;75016;Paris;48.8425873;2.2683262;;Mo-Sa 07:30-20:00;;https://www.openstreetmap.org/node/1029898253
 node:1827365961;Boulangerie de St Jores;2, Rue Jean de La Fontaine, 75016, Paris;75016;Paris;48.8529085;2.2756368;+33 1 42 88 26 72;"Mo-Fr 07:00-20:30; Sa 07:30-18:30";;https://www.openstreetmap.org/node/1827365961
@@ -28012,6 +28019,7 @@ node:2611722741;Au rocher d'Avon;29 bis, Avenue Franklin Roosevelt, 77210, Avon;
 node:6156657646;Boulangerie La Gretzoise;32, Rue de Paris, 77220, Gretz-Armainvilliers;77220;Gretz-Armainvilliers;48.7404278;2.7379271;;;;https://www.openstreetmap.org/node/6156657646
 node:2780273344;Le Jardin des Gourmandises;3, Rue de la Plaine, 77220, Presles-en-Brie;77220;Presles-en-Brie;48.7163042;2.7378683;+33 1 64 25 36 78;;;https://www.openstreetmap.org/node/2780273344
 node:8721082332;maison Durant;4, Rue de Paris, 77220, Tournan-en-Brie;77220;Tournan-en-Brie;48.7403264;2.7649916;+33 1 64 07 82 14;"Mo,Tu,Fr,Sa 07:00-19:30; Su 07:00-18:00";https://www.facebook.com/auroretjeremy/;https://www.openstreetmap.org/node/8721082332
+node:14505935583;Boulangerie Les Saveurs de Moussy;7, allée Jeanne d'Arc, Chem.indes Vignettes, 77230, Moussy-le-Vieux;77230;Moussy-le-Vieux;49.0504224;2.6211536;+33 6 86 85 89 93;Mo-Fr 06:00-20:00,Sa-Su 07:00-20:00;https://www.instagram.com/saveurs2moussy;https://www.openstreetmap.org/node/14505935583
 way:592044696;Boulangerie Louise;ZAC Communale des Deux Moulins, 77230, Saint-Mard;77230;Saint-Mard;49.039981222222224;2.685951211111111;+33 1 60 21 62 67;"Mo-Sa 06:00-20:00; Su 06:30-19:30";https://www.boulangerielouise.com/boulangerie/boulangerie-louise-saint-mard/;https://www.openstreetmap.org/way/592044696
 node:4427391674;Marie Blachère;77240, Cesson;77240;Cesson;48.5878239;2.5984522;+331 60 99 22 31;Mo-Sa 07:30-19:30;https://boulangeries.marieblachere.com/fr/france-FR/5404/marie-blachere-cesson/details;https://www.openstreetmap.org/node/4427391674
 node:3608630608;Boulangerie Patisserie;4, Place Madame de Montesson, 77240, Seine-Port;77240;Seine-Port;48.5578515;2.5481666;+33 1 60 63 51 20;Tu-Su 07:00-13:30,15:00-19:45;;https://www.openstreetmap.org/node/3608630608
@@ -28471,6 +28479,7 @@ way:129941636;Le pétrin Ribeïrou;310, Avenue de l'Arlésienne, 83210, Solliès
 node:2927642895;Au pain d'autrefois;40, Avenue Gabriel Péri, 83220;83220;;43.106351;6.022945;;;;https://www.openstreetmap.org/node/2927642895
 node:2927697125;La Framboisine;57, Rue Joseph Lantrua, 83220;83220;;43.1063902;6.0219418;+33 4 94 14 90 19;"Mo-We, Fr-Sa 06:00-19:30; Su 06:00-18:00";;https://www.openstreetmap.org/node/2927697125
 node:8889512717;Boulangerie Texier;33, Avenue Jean Moulin, 83220, Le Pradet;83220;Le Pradet;43.1074301;6.0166514;+33 4 83 42 50 06;"Mo-Sa 06:30-20:00; Su 07:00-19:30";https://www.boulangerietexier.com/;https://www.openstreetmap.org/node/8889512717
+node:14504220101;Le pain du béal;24, Avenue du Lieutenant Jean Toucas, 83260;83260;;43.1491646;6.0726734;0494660091;"Tu-Sa 06:30-19:00; Su 06:30-13:00";;https://www.openstreetmap.org/node/14504220101
 node:7567271676;Boulangerie de la Gare;56, Boulevard Jean Jaurès, 83270, Saint-Cyr sur Mer;83270;Saint-Cyr sur Mer;43.1856377;5.7063579;+33 4 94 32 13 43;;;https://www.openstreetmap.org/node/7567271676
 node:9386422250;Maison Thomas;4, Avenue du Port, 83270, Saint-Cyr sur Mer;83270;Saint-Cyr sur Mer;43.1795626;5.6886768;;;;https://www.openstreetmap.org/node/9386422250
 node:7350981964;Boulangerie Gourmande de Saint Léger;128, Avenue Maréchal Juin, 83300, Draguignan;83300;Draguignan;43.5311735;6.4699384;+33 4 94 68 19 58;"Mo-Fr 06:00-13:30,15:00-19:30; We 06:00-13:30; Sa 06:00-13:00,15:00-19:30; Su 07:00-13:00";https://boulangeriegourmandedestleger.fr/;https://www.openstreetmap.org/node/7350981964
