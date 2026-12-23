@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:35:05.157381+00:00",
+  "generated_at": "2026-12-23T13:12:29.917788+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 29637,
+  "count": 29639,
   "items": [
     {
       "id": "node:7347567511",
@@ -574,6 +574,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/12822702405"
+    },
+    {
+      "id": "node:14511705107",
+      "nom": "A la Belle Grigne",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.1205408,
+      "longitude": 3.1833667,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14511705107"
     },
     {
       "id": "node:12542800643",
@@ -4190,6 +4203,19 @@
       "osm_url": "https://www.openstreetmap.org/node/1428934939"
     },
     {
+      "id": "node:1800441446",
+      "nom": "Artisan Boulanger et Patissier",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.8778549,
+      "longitude": 1.9569897,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/1800441446"
+    },
+    {
       "id": "node:6631691308",
       "nom": "Artisan Boulanger&Banette",
       "adresse": "",
@@ -4253,19 +4279,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/735220921"
-    },
-    {
-      "id": "node:13112421224",
-      "nom": "Artisan Daniel Navetat",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 46.6775394,
-      "longitude": 2.1203405,
-      "telephone": "",
-      "horaires": "Mo,We-Sa 06:30-13:15; Su 07:45-13:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/13112421224"
     },
     {
       "id": "node:2408861785",
@@ -11254,8 +11267,8 @@
       "adresse": "",
       "code_postal": "",
       "commune": "",
-      "latitude": 47.8262009,
-      "longitude": -0.0175199,
+      "latitude": 47.8261538,
+      "longitude": -0.0174975,
       "telephone": "",
       "horaires": "closed",
       "site": "",
@@ -25612,6 +25625,19 @@
       "horaires": "Tu-Sa 06:00-19:30; Su 06:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2835884432"
+    },
+    {
+      "id": "node:3415645847",
+      "nom": "Banette",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.4256525,
+      "longitude": 6.7685954,
+      "telephone": "+33 4 94 95 07 82",
+      "horaires": "",
+      "site": "https://www.banette.fr/boulangerie/boulaire-st-raphael.html",
+      "osm_url": "https://www.openstreetmap.org/node/3415645847"
     },
     {
       "id": "node:3822613269",
@@ -43366,9 +43392,9 @@
       "commune": "",
       "latitude": 47.3393535,
       "longitude": 5.0669628,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 3 54 17 09 57",
+      "horaires": "Mo-Su 06:30-20:00",
+      "site": "https://etablissements.groupe-feuillette.fr/etablissement/boulangerie-feuillette-dijon",
       "osm_url": "https://www.openstreetmap.org/node/14464680201"
     },
     {
@@ -43626,9 +43652,9 @@
       "commune": "",
       "latitude": 50.28454674285714,
       "longitude": 2.740936414285714,
-      "telephone": "",
+      "telephone": "+33 3 62 26 50 49",
       "horaires": "Mo-Su 06:00-20:00",
-      "site": "",
+      "site": "https://etablissements.groupe-feuillette.fr/etablissement/boulangerie-feuillette-arras",
       "osm_url": "https://www.openstreetmap.org/way/501219379"
     },
     {
@@ -50803,7 +50829,7 @@
       "latitude": 48.8257746,
       "longitude": 2.3474534,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Su 06:00-20:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/703658942"
     },
@@ -119292,19 +119318,6 @@
       "osm_url": "https://www.openstreetmap.org/node/13606255849"
     },
     {
-      "id": "node:13608061943",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.4691857,
-      "longitude": 5.7863833,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/13608061943"
-    },
-    {
       "id": "node:13611908637",
       "nom": "Boulangerie sans nom",
       "adresse": "",
@@ -134684,6 +134697,19 @@
       "osm_url": "https://www.openstreetmap.org/node/8201708648"
     },
     {
+      "id": "node:14510778949",
+      "nom": "Clef Dorée",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.7400162,
+      "longitude": 4.8587298,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14510778949"
+    },
+    {
       "id": "node:10253464379",
       "nom": "Clem & Gwen",
       "adresse": "",
@@ -134861,7 +134887,7 @@
       "latitude": 48.4546441,
       "longitude": -2.0485891,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Tu-We, Sa 06:30-19:15; Th 07:00-18:00; Su 06:30-19:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7356456749"
     },
@@ -157525,19 +157551,6 @@
       "osm_url": "https://www.openstreetmap.org/node/11716348500"
     },
     {
-      "id": "node:5471578998",
-      "nom": "L'Atelier Fariné",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.9759572,
-      "longitude": 7.5174302,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/5471578998"
-    },
-    {
       "id": "node:1156195597",
       "nom": "L'Atelier Gabriel",
       "adresse": "",
@@ -163117,7 +163130,7 @@
     {
       "id": "node:2431087585",
       "nom": "L'Épi d'Or",
-      "adresse": "19, Rue de Falaise",
+      "adresse": "",
       "code_postal": "",
       "commune": "",
       "latitude": 49.0194036,
@@ -165801,7 +165814,7 @@
       "latitude": 45.7104273,
       "longitude": -0.8891013,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Sa 07:00-13:00,16:30-19:00; We,Su 07:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/12513292596"
     },
@@ -166532,6 +166545,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9805800195"
+    },
+    {
+      "id": "way:78428745",
+      "nom": "La Boulangerie",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 42.62298191428572,
+      "longitude": 2.7702593285714285,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/way/78428745"
     },
     {
       "id": "node:9147997201",
@@ -180347,9 +180373,9 @@
       "commune": "",
       "latitude": 44.6159447,
       "longitude": -1.1262638,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 57 15 88 68",
+      "horaires": "Mo-Sa 06:00-20:00; Su off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-la-teste-de-buch-33260/",
       "osm_url": "https://www.openstreetmap.org/node/7756325462"
     },
     {
@@ -180373,9 +180399,9 @@
       "commune": "",
       "latitude": 43.6159211,
       "longitude": 1.3435234,
-      "telephone": "",
+      "telephone": "+33 5 61 49 64 24",
       "horaires": "Mo-Sa 06:00-20:00",
-      "site": "",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-colomiers/",
       "osm_url": "https://www.openstreetmap.org/node/5679965246"
     },
     {
@@ -180386,8 +180412,8 @@
       "commune": "",
       "latitude": 43.6011717,
       "longitude": 1.2998107,
-      "telephone": "",
-      "horaires": "",
+      "telephone": "+33 9 67 03 16 37",
+      "horaires": "Mo-Sa 05:00-20:30; Su 06:00-20:30",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-colomiers-31770/",
       "osm_url": "https://www.openstreetmap.org/node/6055968208"
     },
@@ -180399,9 +180425,9 @@
       "commune": "",
       "latitude": 44.0177537,
       "longitude": 1.3572809,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 21 10 00",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-montauban-esplanade-des-fontaines-82000/",
       "osm_url": "https://www.openstreetmap.org/node/11179125213"
     },
     {
@@ -180699,7 +180725,7 @@
       "latitude": 49.3223649,
       "longitude": 5.2684382,
       "telephone": "",
-      "horaires": "Tu-Su 07:00-12:00",
+      "horaires": "Tu-Fr 06:30-12:15; Sa,Su 07:00-12:15",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/13135737652"
     },
@@ -181205,8 +181231,8 @@
       "commune": "",
       "latitude": 44.17041304761905,
       "longitude": 0.6091757380952381,
-      "telephone": "",
-      "horaires": "",
+      "telephone": "+33 5 53 47 34 48",
+      "horaires": "Mo-Sa 06:00-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-le-passage/",
       "osm_url": "https://www.openstreetmap.org/way/220450031"
     },
@@ -181218,9 +181244,9 @@
       "commune": "",
       "latitude": 43.3021033,
       "longitude": -0.3087223777777778,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 59 33 33 93",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-lamiedepain-idron/",
       "osm_url": "https://www.openstreetmap.org/way/708309837"
     },
     {
@@ -181257,9 +181283,9 @@
       "commune": "",
       "latitude": 43.6915287,
       "longitude": 1.3567891,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 61 59 51 06",
+      "horaires": "Mo,We-Sa 06:00-20:00; Su 06:00-19:00; Tu off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-seilh-31840/",
       "osm_url": "https://www.openstreetmap.org/node/571157202"
     },
     {
@@ -181270,7 +181296,7 @@
       "commune": "",
       "latitude": 43.1028279,
       "longitude": 1.6285862,
-      "telephone": "+33 5 61 69 72 98",
+      "telephone": "+33 5 34 02 37 13",
       "horaires": "Mo-Sa 06:00-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-pamiers-09100/",
       "osm_url": "https://www.openstreetmap.org/node/2296479504"
@@ -181283,7 +181309,7 @@
       "commune": "",
       "latitude": 43.592538,
       "longitude": 2.2163129,
-      "telephone": "",
+      "telephone": "+33 5 63 51 04 93",
       "horaires": "Mo-Sa 06:00-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-castres-81100/",
       "osm_url": "https://www.openstreetmap.org/node/2463348443"
@@ -181309,9 +181335,9 @@
       "commune": "",
       "latitude": 43.6082982,
       "longitude": 1.3724064,
-      "telephone": "",
+      "telephone": "+33 5 34 64 59 85",
       "horaires": "Mo-Fr 06:00-19:30; Sa 07:00-14:00",
-      "site": "",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-saint-martin-du-touch-31300/",
       "osm_url": "https://www.openstreetmap.org/node/4995383938"
     },
     {
@@ -181322,9 +181348,9 @@
       "commune": "",
       "latitude": 43.464619,
       "longitude": 1.3969119,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 34 47 72 10",
+      "horaires": "Mo-Sa 06:00-20:00; Su off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-labarthe-leze-31860/",
       "osm_url": "https://www.openstreetmap.org/node/7319962150"
     },
     {
@@ -181335,7 +181361,7 @@
       "commune": "",
       "latitude": 43.5457952,
       "longitude": 1.5060163,
-      "telephone": "",
+      "telephone": "+33 5 34 41 64 46",
       "horaires": "Mo-Sa 07:30-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-labege-31670/",
       "osm_url": "https://www.openstreetmap.org/node/7562051345"
@@ -181348,9 +181374,9 @@
       "commune": "",
       "latitude": 44.0015831,
       "longitude": 1.3546659,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 03 50 22",
+      "horaires": "Mo-Sa 06:00-19:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-montauban-sapiac-82000/",
       "osm_url": "https://www.openstreetmap.org/node/9376388713"
     },
     {
@@ -181374,9 +181400,9 @@
       "commune": "",
       "latitude": 43.9816207,
       "longitude": 1.3302553,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 30 02 15",
+      "horaires": "Mo-Sa 06:00-20:00; Su 07:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-montauban-albasud-82000",
       "osm_url": "https://www.openstreetmap.org/node/12180678046"
     },
     {
@@ -181400,9 +181426,9 @@
       "commune": "",
       "latitude": 44.1151226,
       "longitude": 1.1122586625,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 29 08 68",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-moissac-82200/",
       "osm_url": "https://www.openstreetmap.org/way/59120853"
     },
     {
@@ -181439,9 +181465,9 @@
       "commune": "",
       "latitude": 47.1861551,
       "longitude": -1.455246,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 9 86 17 40 37",
+      "horaires": "Mo-Sa 06:00-20:00; Su off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-basse-goulaine-44115/",
       "osm_url": "https://www.openstreetmap.org/node/11255037353"
     },
     {
@@ -181491,9 +181517,9 @@
       "commune": "",
       "latitude": 43.880451,
       "longitude": 5.3840145,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 4 90 05 07 36",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-apt-84400/",
       "osm_url": "https://www.openstreetmap.org/node/5422650912"
     },
     {
@@ -192424,9 +192450,9 @@
       "commune": "",
       "latitude": 44.0451944,
       "longitude": 1.3883416,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 63 84 95",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-montauban-albanord/",
       "osm_url": "https://www.openstreetmap.org/way/127862863"
     },
     {
@@ -192489,8 +192515,8 @@
       "commune": "",
       "latitude": 42.7317136,
       "longitude": 2.8949055,
-      "telephone": "",
-      "horaires": "",
+      "telephone": "+33 4 68 57 18 15",
+      "horaires": "Mo-Sa 06:00-20:00; Su off",
       "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-perpignan-66000/",
       "osm_url": "https://www.openstreetmap.org/node/10084928733"
     },
@@ -192503,8 +192529,8 @@
       "latitude": 43.3437202,
       "longitude": 3.2378494,
       "telephone": "",
-      "horaires": "",
-      "site": "",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-beziers-34500/",
       "osm_url": "https://www.openstreetmap.org/node/13063719307"
     },
     {
@@ -192517,7 +192543,7 @@
       "longitude": 1.2805744,
       "telephone": "",
       "horaires": "",
-      "site": "",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-limoges/",
       "osm_url": "https://www.openstreetmap.org/node/2766605990"
     },
     {
@@ -192541,9 +192567,9 @@
       "commune": "",
       "latitude": 43.8315766,
       "longitude": 1.3926977,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 34 27 45 72",
+      "horaires": "Tu-Su 06:00-20:00; Mo off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-fronton-31620/",
       "osm_url": "https://www.openstreetmap.org/node/7444320332"
     },
     {
@@ -192554,9 +192580,9 @@
       "commune": "",
       "latitude": 43.2408907,
       "longitude": 0.0792324,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 36 09 02 30",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-tarbes/",
       "osm_url": "https://www.openstreetmap.org/node/9149396253"
     },
     {
@@ -192567,9 +192593,9 @@
       "commune": "",
       "latitude": 44.0578246,
       "longitude": 1.0997633,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 94 09 72",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-castelsarrasin-82100/",
       "osm_url": "https://www.openstreetmap.org/node/11652321135"
     },
     {
@@ -192580,9 +192606,9 @@
       "commune": "",
       "latitude": 43.5567238,
       "longitude": 1.3647483,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 34 36 51 76",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-cugnaux-31270/",
       "osm_url": "https://www.openstreetmap.org/node/12648198808"
     },
     {
@@ -192595,7 +192621,7 @@
       "longitude": 1.4227248,
       "telephone": "",
       "horaires": "Mo-Fr 06:00-19:00",
-      "site": "",
+      "site": "https://www.lamiedepain-boulangerie.fr/la-mie-de-pain-toulouse-oncopole-31100/",
       "osm_url": "https://www.openstreetmap.org/node/13752895476"
     },
     {
@@ -192606,9 +192632,9 @@
       "commune": "",
       "latitude": 44.0578285,
       "longitude": 1.0997314833333334,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 94 09 72",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-castelsarrasin-82100/",
       "osm_url": "https://www.openstreetmap.org/way/1443907443"
     },
     {
@@ -205983,7 +206009,7 @@
       "commune": "",
       "latitude": 47.317392,
       "longitude": -2.074654,
-      "telephone": "",
+      "telephone": "+33240616409",
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1553394036"
@@ -207651,6 +207677,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/859338285"
+    },
+    {
+      "id": "node:14511598316",
+      "nom": "Le Fournil du Château",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 49.0354543,
+      "longitude": -0.9791999,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14511598316"
     },
     {
       "id": "node:14087412915",
@@ -227788,19 +227827,6 @@
       "horaires": "We,Fr 16:30-19:30; Mo-Tu,Th,Sa-Su off",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1788657543"
-    },
-    {
-      "id": "node:4174759096",
-      "nom": "Les Pains de mon Moulin",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.4620978,
-      "longitude": -2.042884,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/4174759096"
     },
     {
       "id": "way:136535191",
@@ -288331,6 +288357,19 @@
       "osm_url": "https://www.openstreetmap.org/node/10291393132"
     },
     {
+      "id": "node:14511984301",
+      "nom": "Ô Fournil de Nico & Steph",
+      "adresse": "2, Place de l'Église",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 46.6779888,
+      "longitude": 2.1226572,
+      "telephone": "",
+      "horaires": "Tu-Su 07:00-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14511984301"
+    },
+    {
       "id": "node:8085823133",
       "nom": "Ô Fournil de Saint-Pierre",
       "adresse": "",
@@ -290459,7 +290498,7 @@
       "longitude": 5.426976,
       "telephone": "+33 4 91 74 78 05",
       "horaires": "06:00-20:00",
-      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-marseille/",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-marseille",
       "osm_url": "https://www.openstreetmap.org/node/7755919110"
     },
     {
@@ -290548,9 +290587,9 @@
       "commune": "Montech",
       "latitude": 43.96292496666666,
       "longitude": 1.24659435,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 68 01 25",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-lamiedepain-montech/",
       "osm_url": "https://www.openstreetmap.org/way/731721769"
     },
     {
@@ -306559,7 +306598,7 @@
     {
       "id": "node:4718272394",
       "nom": "Banette",
-      "adresse": "18, Avenue de l'Île-de-France, 25000",
+      "adresse": "18, Avenue de l’Île-de-France, 25000",
       "code_postal": "25000",
       "commune": "",
       "latitude": 47.2217195,
@@ -312427,7 +312466,7 @@
       "commune": "Bruguières",
       "latitude": 43.720400819999995,
       "longitude": 1.3960319,
-      "telephone": "",
+      "telephone": "+33 5 61 70 12 38",
       "horaires": "Mo-Sa 08:00-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/",
       "osm_url": "https://www.openstreetmap.org/way/607491340"
@@ -313519,7 +313558,7 @@
       "commune": "",
       "latitude": 43.6004485,
       "longitude": 1.3576717,
-      "telephone": "",
+      "telephone": "+33 5 34 28 00 47",
       "horaires": "Mo-Fr 06:00-19:30; Sa 07:00-14:30",
       "site": "https://www.lamiedepain-boulangerie.fr/",
       "osm_url": "https://www.openstreetmap.org/node/12081638069"
@@ -315965,7 +316004,7 @@
       "longitude": -0.679794,
       "telephone": "+33 5 56 34 19 72",
       "horaires": "",
-      "site": "",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-merignac-33700/",
       "osm_url": "https://www.openstreetmap.org/node/10824037134"
     },
     {
@@ -324661,8 +324700,8 @@
       "latitude": 43.9181656,
       "longitude": -0.453303,
       "telephone": "",
-      "horaires": "",
-      "site": "",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-saint-avit-40090/",
       "osm_url": "https://www.openstreetmap.org/node/2874036362"
     },
     {
@@ -325402,8 +325441,8 @@
       "latitude": 43.6684829,
       "longitude": -1.2822949,
       "telephone": "+33 5 58 41 96 85",
-      "horaires": "",
-      "site": "",
+      "horaires": "Mo-Su 06:00-20:00",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-saint-vincent-de-tyrosse-40230/%20",
       "osm_url": "https://www.openstreetmap.org/node/9841385521"
     },
     {
@@ -329405,7 +329444,7 @@
       "commune": "SAINT HERBLAIN",
       "latitude": 47.2108866,
       "longitude": -1.6204992,
-      "telephone": "",
+      "telephone": "+33 2 85 52 45 24",
       "horaires": "Mo-Su 06:30-20:00",
       "site": "https://www.lamiedepain-boulangerie.fr/",
       "osm_url": "https://www.openstreetmap.org/node/4883937020"
@@ -330293,19 +330332,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3138196067"
-    },
-    {
-      "id": "node:1800441446",
-      "nom": "Artisan Boulanger et Patissier",
-      "adresse": "10, Rue du Vieux Puits, 45560, Saint-Denis-en-Val",
-      "code_postal": "45560",
-      "commune": "Saint-Denis-en-Val",
-      "latitude": 47.8778549,
-      "longitude": 1.9569897,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/1800441446"
     },
     {
       "id": "node:11390130869",
@@ -336215,8 +336241,8 @@
       "adresse": "12, Place de l'Église, 56320, Priziac",
       "code_postal": "56320",
       "commune": "Priziac",
-      "latitude": 48.0604171,
-      "longitude": -3.4098763,
+      "latitude": 48.0604574,
+      "longitude": -3.4099176,
       "telephone": "+33 2 97 34 62 73",
       "horaires": "Mo-We 07:30-12:30,15:30-19:30; Fr-Sa 07:30-12:30,15:30-19:30; Su 07:30-13:00",
       "site": "https://www.tourismepaysroimorvan.com/au-panier-gourmand/priziac/tabid/7621/fromtabid/7013/offreid/7d734012-f312-45db-8e08-0c4cb27a0021/detail-commerces.aspx",
@@ -337339,6 +337365,19 @@
       "horaires": "Mo-Su 06:30-12:30; Mo-Fr 14:00-18:30; Sa 14:00-17:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9982847032"
+    },
+    {
+      "id": "node:5471578998",
+      "nom": "L'Atelier Fariné",
+      "adresse": "11, Rue Principale, 57230, Baerenthal",
+      "code_postal": "57230",
+      "commune": "Baerenthal",
+      "latitude": 48.9759572,
+      "longitude": 7.5174302,
+      "telephone": "+33387062578",
+      "horaires": "Mo-Sa 06:00-12:00; Tu,We.Th 14:00-18:00; Sa 14:00-17:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/5471578998"
     },
     {
       "id": "node:2883028141",
@@ -344112,19 +344151,6 @@
       "horaires": "We-Fr 09:00-13:00",
       "site": "https://www.neoperpignan.fr/",
       "osm_url": "https://www.openstreetmap.org/node/14017234601"
-    },
-    {
-      "id": "way:78428745",
-      "nom": "La Boulangerie",
-      "adresse": "3, Rue de la Massane, 66300, Llupia",
-      "code_postal": "66300",
-      "commune": "Llupia",
-      "latitude": 42.62298191428572,
-      "longitude": 2.7702593285714285,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/way/78428745"
     },
     {
       "id": "way:64066349",
@@ -353661,8 +353687,8 @@
       "adresse": "23, Place du Gué, 72230, Guécélard",
       "code_postal": "72230",
       "commune": "Guécélard",
-      "latitude": 47.8778658,
-      "longitude": 0.1292799,
+      "latitude": 47.8778521,
+      "longitude": 0.1292844,
       "telephone": "+33 2 43 87 16 43",
       "horaires": "Mo-Fr 06:30-19:00; Sa 06:45-13:30",
       "site": "",
@@ -359851,7 +359877,7 @@
       "commune": "Paris",
       "latitude": 48.8586425,
       "longitude": 2.2754425,
-      "telephone": "09 61 35 08 13",
+      "telephone": "+33 9 61 35 08 13",
       "horaires": "Mo-Sa 07:00-20:00, Su 08:00-14:00",
       "site": "https://www.instagram.com/bopain.paris",
       "osm_url": "https://www.openstreetmap.org/node/6448502651"
@@ -369055,9 +369081,9 @@
       "commune": "Albi",
       "latitude": 43.91859685714286,
       "longitude": 2.1128541285714286,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 5 63 80 59 77",
+      "horaires": "Mo-Sa 06:30-20:30; Su off",
+      "site": "https://www.lamiedepain-boulangerie.fr/boulangerie-la-mie-de-pain-albi-portes-dalbi/",
       "osm_url": "https://www.openstreetmap.org/way/784202843"
     },
     {
@@ -370907,6 +370933,19 @@
       "osm_url": "https://www.openstreetmap.org/node/7093399276"
     },
     {
+      "id": "node:13608061943",
+      "nom": "Le fournil de pourcieux",
+      "adresse": "2, Rue Raoul Blanc, 83470, Pourcieux",
+      "code_postal": "83470",
+      "commune": "Pourcieux",
+      "latitude": 43.4692067,
+      "longitude": 5.7863476,
+      "telephone": "+33 9 52 46 98 20",
+      "horaires": "Tu 06:30-13:00, 16:00-19:00; We 06:30-13:00; Th 16:00-19:00; Fr 06:30-13:00, 16:00-19:00; Sa-Su 06:30-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/13608061943"
+    },
+    {
       "id": "node:13857092980",
       "nom": "Le Fournil Provençal",
       "adresse": "1, Chemin des Fontaines, 83470, Saint-Maximin-la-Sainte-Baume",
@@ -371295,19 +371334,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/2295889261"
-    },
-    {
-      "id": "node:3415645847",
-      "nom": "Banette",
-      "adresse": "29, Rue Marius Allongues, 83700, Saint-Raphaël",
-      "code_postal": "83700",
-      "commune": "Saint-Raphaël",
-      "latitude": 43.4256496,
-      "longitude": 6.7686073,
-      "telephone": "+33 4 94 95 07 82",
-      "horaires": "",
-      "site": "https://www.banette.fr/boulangerie/boulaire-st-raphael.html",
-      "osm_url": "https://www.openstreetmap.org/node/3415645847"
     },
     {
       "id": "node:6920891783",
@@ -378491,8 +378517,8 @@
       "adresse": "120, Rue du Château, 92100, Boulogne-Billancourt",
       "code_postal": "92100",
       "commune": "Boulogne-Billancourt",
-      "latitude": 48.8423307,
-      "longitude": 2.2402273,
+      "latitude": 48.8423468,
+      "longitude": 2.2402282,
       "telephone": "",
       "horaires": "Mo-Sa 06:30-21:00; Su 07:00-21:00",
       "site": "",
