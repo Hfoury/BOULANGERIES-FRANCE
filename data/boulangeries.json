@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T12:53:06.815334+00:00",
+  "generated_at": "2026-12-25T12:42:15.729808+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 29637,
+  "count": 29641,
   "items": [
     {
       "id": "node:7347567511",
@@ -20401,6 +20401,19 @@
       "osm_url": "https://www.openstreetmap.org/node/12887011428"
     },
     {
+      "id": "node:9984330732",
+      "nom": "Aux Pains Des Montagne",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.8436407,
+      "longitude": 2.660404,
+      "telephone": "",
+      "horaires": "Mo off; Tu,Th-Sa 07:00-12:30,15:00-18:30; We,Su 07:00-12:30",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/9984330732"
+    },
+    {
       "id": "node:862885506",
       "nom": "Aux Pains Dorés",
       "adresse": "",
@@ -33266,7 +33279,7 @@
       "latitude": 44.9065404,
       "longitude": -0.4865372,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Sa 06:30-20:00",
       "site": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-sainte-eulalie/",
       "osm_url": "https://www.openstreetmap.org/node/8262620460"
     },
@@ -44693,7 +44706,7 @@
       "latitude": 43.682621,
       "longitude": 3.5767485,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Sa 06:30-19:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/9963859268"
     },
@@ -55161,19 +55174,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/64771515"
-    },
-    {
-      "id": "way:145765939",
-      "nom": "Boulangerie Patisserie",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 47.44922707692308,
-      "longitude": -2.3177865384615384,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/way/145765939"
     },
     {
       "id": "way:237418343",
@@ -75300,6 +75300,19 @@
       "osm_url": "https://www.openstreetmap.org/node/370142584"
     },
     {
+      "id": "node:2455515179",
+      "nom": "Boulangerie du théâtre",
+      "adresse": "34, Avenue Victor Hugo",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.4103314,
+      "longitude": 3.697604,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/2455515179"
+    },
+    {
       "id": "node:2206863547",
       "nom": "Boulangerie du télégraphe",
       "adresse": "",
@@ -75974,6 +75987,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/8850821775"
+    },
+    {
+      "id": "node:11074283088",
+      "nom": "Boulangerie pâtisserie",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.9368375,
+      "longitude": 2.3482341,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/11074283088"
     },
     {
       "id": "node:5528315251",
@@ -76780,6 +76806,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/8534089381"
+    },
+    {
+      "id": "node:14519203569",
+      "nom": "Boulangerie pâtisserie restauration traiteur",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.7760323,
+      "longitude": 4.8621858,
+      "telephone": "",
+      "horaires": "Mo-Sa 07:00-19:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14519203569"
     },
     {
       "id": "node:1808907154",
@@ -100247,19 +100286,6 @@
       "osm_url": "https://www.openstreetmap.org/node/11039976569"
     },
     {
-      "id": "node:11074283088",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.9368375,
-      "longitude": 2.3482341,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/11074283088"
-    },
-    {
       "id": "node:11074312214",
       "nom": "Boulangerie sans nom",
       "adresse": "",
@@ -107538,19 +107564,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3023167240"
-    },
-    {
-      "id": "node:3222923121",
-      "nom": "Boulangerie sans nom",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.6952752,
-      "longitude": 1.4373823,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/3222923121"
     },
     {
       "id": "node:3239517271",
@@ -131681,6 +131694,19 @@
       "osm_url": "https://www.openstreetmap.org/node/7449689894"
     },
     {
+      "id": "node:14518228472",
+      "nom": "Chez Baptiste",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 50.7410035,
+      "longitude": 3.0125428,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14518228472"
+    },
+    {
       "id": "node:1434297072",
       "nom": "Chez Bastogne",
       "adresse": "1, Rue des Ecoles Laïques",
@@ -143600,6 +143626,19 @@
       "horaires": "Mo,Su off; Tu-Sa 08:00-19:30",
       "site": "https://farine-lepresaintgervais.com/",
       "osm_url": "https://www.openstreetmap.org/node/13900800645"
+    },
+    {
+      "id": "node:14519139951",
+      "nom": "Farine",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.9562015,
+      "longitude": 4.9340062,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14519139951"
     },
     {
       "id": "node:2183110507",
@@ -159018,6 +159057,19 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/3252044535"
+    },
+    {
+      "id": "node:14518163301",
+      "nom": "L'Avenue",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.1736215,
+      "longitude": 6.4492569,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14518163301"
     },
     {
       "id": "node:8473463177",
@@ -186814,6 +186866,19 @@
       "osm_url": "https://www.openstreetmap.org/node/12121030647"
     },
     {
+      "id": "node:14519543418",
+      "nom": "La Pétrie",
+      "adresse": "Route de Rouens",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 49.8642656,
+      "longitude": 2.2244025,
+      "telephone": "",
+      "horaires": "",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/14519543418"
+    },
+    {
       "id": "node:1749848266",
       "nom": "La Pétrie",
       "adresse": "",
@@ -192103,19 +192168,6 @@
       "horaires": "Mo-Su 06:30-19:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7552254910"
-    },
-    {
-      "id": "node:9984330732",
-      "nom": "La maison des délices",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.8436407,
-      "longitude": 2.660404,
-      "telephone": "",
-      "horaires": "Mo off; Tu,Th-Sa 07:00-12:30,15:00-18:30; We,Su 07:00-12:30",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/9984330732"
     },
     {
       "id": "node:10178645435",
@@ -205014,19 +205066,6 @@
       "osm_url": "https://www.openstreetmap.org/node/3901865563"
     },
     {
-      "id": "node:12113482525",
-      "nom": "Le Fournil de Val",
-      "adresse": "11, Route de Saint-Medard",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.9117487,
-      "longitude": -0.7249198,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/12113482525"
-    },
-    {
       "id": "node:6867082236",
       "nom": "Le Fournil de Val de Reuil",
       "adresse": "",
@@ -210381,6 +210420,19 @@
       "horaires": "Tu-Fr 06:30-14:00,16:00-19:00; Sa 06:30-13:00; Su 06:30-12:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/7883252945"
+    },
+    {
+      "id": "node:4992575021",
+      "nom": "Le Moulin d'Aubenas",
+      "adresse": "116, Chemin des Vignettes",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.6124297,
+      "longitude": 4.4093495,
+      "telephone": "+33 4 75 35 52 57",
+      "horaires": "Tu-Su 06:00-19:00",
+      "site": "https://www.lemoulindaubenas.fr/",
+      "osm_url": "https://www.openstreetmap.org/node/4992575021"
     },
     {
       "id": "node:911887899",
@@ -233508,6 +233560,32 @@
       "horaires": "Mo,We-Sa 06:00-13:00,15:00-19:30; Su 06:00-13:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/1132443335"
+    },
+    {
+      "id": "node:7384272171",
+      "nom": "M&T L'Avenue",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.8853014,
+      "longitude": 1.8791866,
+      "telephone": "+33 2 38 56 55 03",
+      "horaires": "Mo-Sa 06:00-19:45; Su 06:00-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/7384272171"
+    },
+    {
+      "id": "node:456361313",
+      "nom": "M&T L'avenue",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.879819,
+      "longitude": 1.8700217,
+      "telephone": "",
+      "horaires": "Tu-Su 06:30-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/456361313"
     },
     {
       "id": "node:13436004281",
@@ -278315,7 +278393,7 @@
       "commune": "",
       "latitude": 44.7532656,
       "longitude": 4.695397,
-      "telephone": "+33987372554",
+      "telephone": "+33 9 87 37 25 54",
       "horaires": "Tu-Fr 06:00-13:30,15:30-19:00; Sa 06:00-13:30,15:30-18:30; Su 06:15-12:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/12384951001"
@@ -295713,19 +295791,6 @@
       "horaires": "Mo-Sa 08:00-18:00; Su 09:00-12:00",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/11637527653"
-    },
-    {
-      "id": "node:4992575021",
-      "nom": "Moulin D'Aubenas",
-      "adresse": "116, Chemin des Vignettes, 07200",
-      "code_postal": "07200",
-      "commune": "",
-      "latitude": 44.6124297,
-      "longitude": 4.4093495,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/4992575021"
     },
     {
       "id": "node:6257728126",
@@ -313538,6 +313603,19 @@
       "osm_url": "https://www.openstreetmap.org/node/12081638069"
     },
     {
+      "id": "node:3222923121",
+      "nom": "Maison Palladivino",
+      "adresse": "25, Route de Pechbonnieu, 31780",
+      "code_postal": "31780",
+      "commune": "",
+      "latitude": 43.6952752,
+      "longitude": 1.4373823,
+      "telephone": "0562752621",
+      "horaires": "Tu-Sa 06:00-19:30; Su 06:00-13:00",
+      "site": "",
+      "osm_url": "https://www.openstreetmap.org/node/3222923121"
+    },
+    {
       "id": "node:10781973423",
       "nom": "Boulangerie sans nom",
       "adresse": "Rue Raymond Artigue, 31800, Labarthe-Rivière",
@@ -328516,14 +328594,14 @@
     {
       "id": "node:6387576372",
       "nom": "Le Tendre Epi",
-      "adresse": "44290, Guémené-Penfao",
+      "adresse": "9, Place Simon, 44290, Guémené-Penfao",
       "code_postal": "44290",
       "commune": "Guémené-Penfao",
       "latitude": 47.6279863,
       "longitude": -1.8333203,
-      "telephone": "",
-      "horaires": "",
-      "site": "",
+      "telephone": "+33 2 40 51 05 81",
+      "horaires": "Mo,Su off; Tu-Sa 06:30-19:00",
+      "site": "https://www.festivaldespains.com/detail-point-boulangerie.aspx?id=4806",
       "osm_url": "https://www.openstreetmap.org/node/6387576372"
     },
     {
@@ -330449,32 +330527,6 @@
       "horaires": "",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/way/159262459"
-    },
-    {
-      "id": "node:7384272171",
-      "nom": "M&T L'Avenue",
-      "adresse": "Route de Saint-Mesmin, 45750, Saint-Pryvé-Saint-Mesmin",
-      "code_postal": "45750",
-      "commune": "Saint-Pryvé-Saint-Mesmin",
-      "latitude": 47.8853014,
-      "longitude": 1.8791866,
-      "telephone": "+33 2 38 56 55 03",
-      "horaires": "Mo-Sa 06:00-19:45; Su 06:00-13:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/7384272171"
-    },
-    {
-      "id": "node:456361313",
-      "nom": "M&T L'avenue",
-      "adresse": "25, Place Clovis, 45750, Saint-Pryvé-Saint-Mesmin",
-      "code_postal": "45750",
-      "commune": "Saint-Pryvé-Saint-Mesmin",
-      "latitude": 47.879819,
-      "longitude": 1.8700217,
-      "telephone": "",
-      "horaires": "Tu-Su 06:30-13:00",
-      "site": "",
-      "osm_url": "https://www.openstreetmap.org/node/456361313"
     },
     {
       "id": "node:10877203707",
@@ -368646,7 +368698,7 @@
     },
     {
       "id": "node:8371820617",
-      "nom": "Boulangerie sans nom",
+      "nom": "Boulangerie Valentin Mellier",
       "adresse": "47, Route de Liercourt, 80140, Huppy",
       "code_postal": "80140",
       "commune": "Huppy",
@@ -376550,14 +376602,14 @@
     },
     {
       "id": "node:14185747200",
-      "nom": "Boulangerie sans nom",
+      "nom": "L'Atelier du Pain",
       "adresse": "24, Place des Héros, 89100, Sens",
       "code_postal": "89100",
       "commune": "Sens",
       "latitude": 48.1985479,
       "longitude": 3.2905362,
       "telephone": "",
-      "horaires": "",
+      "horaires": "Mo-Sa 07:00-19:30; Su 08:00-12:30",
       "site": "",
       "osm_url": "https://www.openstreetmap.org/node/14185747200"
     },
